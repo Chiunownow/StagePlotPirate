@@ -3,84 +3,84 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/a_down.png",
     "w": 35,
     "h": 26,
-    "title": "Arrow Down | 箭头与舞台标记"
+    "title": "Arrow Down"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/a_up.png",
     "w": 35,
     "h": 26,
-    "title": "Arrow Up | 箭头与舞台标记"
+    "title": "Arrow Up"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/acenter.png",
     "w": 15,
     "h": 15,
-    "title": "Center Marker | 箭头与舞台标记"
+    "title": "Center Marker"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjlw.png",
     "w": 25,
     "h": 25,
-    "title": "Adjustment Arrow - Left | 箭头与舞台标记"
+    "title": "Adjustment Arrow - Left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjrw.png",
     "w": 25,
     "h": 25,
-    "title": "Adjustment Arrow - Right | 箭头与舞台标记"
+    "title": "Adjustment Arrow - Right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjy.png",
     "w": 25,
     "h": 25,
-    "title": "Adjustment Arrow - Down | 箭头与舞台标记"
+    "title": "Adjustment Arrow - Down"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/aleft.png",
     "w": 15,
     "h": 15,
-    "title": "Small Left Arrow | 箭头与舞台标记"
+    "title": "Small Left Arrow"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/aright.png",
     "w": 15,
     "h": 15,
-    "title": "Small Right Arrow | 箭头与舞台标记"
+    "title": "Small Right Arrow"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/down.png",
     "w": 16,
     "h": 11,
-    "title": "Down | 箭头与舞台标记"
+    "title": "Down"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/icon_bigger.png",
     "w": 32,
     "h": 32,
-    "title": "Icon Bigger | 箭头与舞台标记"
+    "title": "Icon Bigger"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/last.png",
     "w": 26,
     "h": 35,
-    "title": "Last | 箭头与舞台标记"
+    "title": "Last"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/movestage.png",
     "w": 30,
     "h": 60,
-    "title": "Move Stage | 箭头与舞台标记"
+    "title": "Move Stage"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/next.png",
     "w": 26,
     "h": 35,
-    "title": "Next | 箭头与舞台标记"
+    "title": "Next"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/up.png",
     "w": 16,
     "h": 10,
-    "title": "Up | 箭头与舞台标记"
+    "title": "Up"
   }
 ]</mxlibrary>

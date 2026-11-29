@@ -3,48 +3,48 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/singer/singer.png",
     "w": 53,
     "h": 80,
-    "title": "Singer | 歌手人物图形"
+    "title": "Singer"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/singer/singerB.png",
     "w": 56,
     "h": 70,
-    "title": "Singer - Back view | 歌手人物图形 背面"
+    "title": "Singer - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/singer/singerL.png",
     "w": 71,
     "h": 65,
-    "title": "Singer - Facing left | 歌手人物图形 朝左"
+    "title": "Singer - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/singer/singerLA.png",
     "w": 41,
     "h": 80,
-    "title": "Singer - Facing left, angled | 歌手人物图形 朝左 斜角"
+    "title": "Singer - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/singer/singerLB.png",
     "w": 67,
     "h": 55,
-    "title": "Singer - Facing left, rear angle | 歌手人物图形 朝左 后斜角"
+    "title": "Singer - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/singer/singerR.png",
     "w": 66,
     "h": 68,
-    "title": "Singer - Facing right | 歌手人物图形 朝右"
+    "title": "Singer - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/singer/singerRA.png",
     "w": 63,
     "h": 65,
-    "title": "Singer - Facing right, angled | 歌手人物图形 朝右 斜角"
+    "title": "Singer - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/singer/singerRB.png",
     "w": 53,
     "h": 80,
-    "title": "Singer - Facing right, rear angle | 歌手人物图形 朝右 后斜角"
+    "title": "Singer - Facing right, rear angle"
   }
 ]</mxlibrary>

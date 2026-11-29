@@ -3,144 +3,144 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/HDMI.png",
     "w": 52,
     "h": 26,
-    "title": "HDMI | 音视频接口"
+    "title": "HDMI"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/NeumannU87suspended.png",
     "w": 25,
     "h": 360,
-    "title": "Neumann U87 Suspended | 音视频接口"
+    "title": "Neumann U87 Suspended"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/RGB.png",
     "w": 50,
     "h": 23,
-    "title": "RGB | 音视频接口"
+    "title": "RGB"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/S-VID.png",
     "w": 26,
     "h": 34,
-    "title": "S-Video | 音视频接口"
+    "title": "S-Video"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/VGA.png",
     "w": 60,
     "h": 31,
-    "title": "VGA | 音视频接口"
+    "title": "VGA"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLR.png",
     "w": 50,
     "h": 25,
-    "title": "XLR | 音视频接口"
+    "title": "XLR"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLRmale.png",
     "w": 51,
     "h": 24,
-    "title": "XLR Male | 音视频接口"
+    "title": "XLR Male"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLRmerge.png",
     "w": 69,
     "h": 49,
-    "title": "XLR Merge | 音视频接口"
+    "title": "XLR Merge"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLRpowered.png",
     "w": 86,
     "h": 29,
-    "title": "XLR Powered | 音视频接口"
+    "title": "XLR Powered"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLRsplitter.png",
     "w": 60,
     "h": 68,
-    "title": "XLR Splitter | 音视频接口"
+    "title": "XLR Splitter"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/doublefemaleXLR.png",
     "w": 56,
     "h": 51,
-    "title": "Double Female XLR | 音视频接口"
+    "title": "Double Female XLR"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/doublemaleXLR.png",
     "w": 55,
     "h": 48,
-    "title": "Double Male XLR | 音视频接口"
+    "title": "Double Male XLR"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/femaleXLRtoquarter.png",
     "w": 92,
     "h": 63,
-    "title": "Female XLR to Quarter | 音视频接口"
+    "title": "Female XLR to Quarter"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/femaleXLRtoquartertrs.png",
     "w": 94,
     "h": 63,
-    "title": "Female XLR to Quarter TRS | 音视频接口"
+    "title": "Female XLR to Quarter TRS"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/maletodoublefemale.png",
     "w": 72,
     "h": 86,
-    "title": "Male To Double Female | 音视频接口"
+    "title": "Male To Double Female"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/quartermale.png",
     "w": 70,
     "h": 38,
-    "title": "Quarter Male | 音视频接口"
+    "title": "Quarter Male"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/quartermale_balanced.png",
     "w": 70,
     "h": 38,
-    "title": "Quarter Male Balanced | 音视频接口"
+    "title": "Quarter Male Balanced"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/quartertomaleXLR.png",
     "w": 80,
     "h": 63,
-    "title": "Quarter to Male XLR | 音视频接口"
+    "title": "Quarter to Male XLR"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/quartertrstomaleXLR.png",
     "w": 98,
     "h": 63,
-    "title": "Quarter TRS to Male XLR | 音视频接口"
+    "title": "Quarter TRS to Male XLR"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/stagebox12.png",
     "w": 30,
     "h": 46,
-    "title": "Stage Box 12 | 音视频接口"
+    "title": "Stage Box 12"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/stagebox16.png",
     "w": 30,
     "h": 52,
-    "title": "Stage Box 16 | 音视频接口"
+    "title": "Stage Box 16"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/stagebox24.png",
     "w": 40,
     "h": 55,
-    "title": "Stage Box 24 | 音视频接口"
+    "title": "Stage Box 24"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/stagebox8.png",
     "w": 30,
     "h": 35,
-    "title": "Stage Box 8 | 音视频接口"
+    "title": "Stage Box 8"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/video.png",
     "w": 32,
     "h": 34,
-    "title": "Video | 音视频接口"
+    "title": "Video"
   }
 ]</mxlibrary>

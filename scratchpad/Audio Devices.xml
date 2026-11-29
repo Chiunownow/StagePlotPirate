@@ -3,198 +3,198 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/CDplayer.png",
     "w": 90,
     "h": 42,
-    "title": "CD Player | 音频设备"
+    "title": "CD Player"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/Compressor.png",
     "w": 90,
     "h": 27,
-    "title": "Compressor | 音频设备"
+    "title": "Compressor"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/DI.png",
     "w": 29,
     "h": 27,
-    "title": "DI | 音频设备"
+    "title": "DI"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/EQ.png",
     "w": 90,
     "h": 26,
-    "title": "EQ | 音频设备"
+    "title": "EQ"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/Gates.png",
     "w": 90,
     "h": 23,
-    "title": "Gates | 音频设备"
+    "title": "Gates"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/Laptop.png",
     "w": 59,
     "h": 37,
-    "title": "Laptop | 音频设备"
+    "title": "Laptop"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopL.png",
     "w": 38,
     "h": 59,
-    "title": "Laptop - Facing left | 音频设备 朝左"
+    "title": "Laptop - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopLA.png",
     "w": 68,
     "h": 58,
-    "title": "Laptop - Facing left, angled | 音频设备 朝左 斜角"
+    "title": "Laptop - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopLB.png",
     "w": 68,
     "h": 63,
-    "title": "Laptop - Facing left, rear angle | 音频设备 朝左 后斜角"
+    "title": "Laptop - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopR.png",
     "w": 38,
     "h": 59,
-    "title": "Laptop - Facing right | 音频设备 朝右"
+    "title": "Laptop - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopRA.png",
     "w": 68,
     "h": 58,
-    "title": "Laptop - Facing right, angled | 音频设备 朝右 斜角"
+    "title": "Laptop - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopRB.png",
     "w": 63,
     "h": 59,
-    "title": "Laptop - Facing right, rear angle | 音频设备 朝右 后斜角"
+    "title": "Laptop - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fan.png",
     "w": 40,
     "h": 34,
-    "title": "Fan | 音频设备"
+    "title": "Fan"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanB.png",
     "w": 40,
     "h": 44,
-    "title": "Fan - Back view | 音频设备 背面"
+    "title": "Fan - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanL.png",
     "w": 34,
     "h": 42,
-    "title": "Fan - Facing left | 音频设备 朝左"
+    "title": "Fan - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanLA.png",
     "w": 42,
     "h": 40,
-    "title": "Fan - Facing left, angled | 音频设备 朝左 斜角"
+    "title": "Fan - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanLB.png",
     "w": 43,
     "h": 50,
-    "title": "Fan - Facing left, rear angle | 音频设备 朝左 后斜角"
+    "title": "Fan - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanR.png",
     "w": 34,
     "h": 42,
-    "title": "Fan - Facing right | 音频设备 朝右"
+    "title": "Fan - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanRA.png",
     "w": 42,
     "h": 40,
-    "title": "Fan - Facing right, angled | 音频设备 朝右 斜角"
+    "title": "Fan - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanRB.png",
     "w": 43,
     "h": 50,
-    "title": "Fan - Facing right, rear angle | 音频设备 朝右 后斜角"
+    "title": "Fan - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/ipad.png",
     "w": 37,
     "h": 30,
-    "title": "Ipad | 音频设备"
+    "title": "Ipad"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/ipadLA.png",
     "w": 35,
     "h": 45,
-    "title": "Ipad - Facing left, angled | 音频设备 朝左 斜角"
+    "title": "Ipad - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/ipadRA.png",
     "w": 34,
     "h": 45,
-    "title": "Ipad - Facing right, angled | 音频设备 朝右 斜角"
+    "title": "Ipad - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/laptopB.png",
     "w": 59,
     "h": 41,
-    "title": "Laptop - Back view | 音频设备 背面"
+    "title": "Laptop - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mackie402.png",
     "w": 30,
     "h": 36,
-    "title": "Mackie 402 | 音频设备"
+    "title": "Mackie 402"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixer.png",
     "w": 81,
     "h": 56,
-    "title": "Mixer | 音频设备"
+    "title": "Mixer"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixerL.png",
     "w": 63,
     "h": 79,
-    "title": "Mixer - Facing left | 音频设备 朝左"
+    "title": "Mixer - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixerLA.png",
     "w": 92,
     "h": 80,
-    "title": "Mixer - Facing left, angled | 音频设备 朝左 斜角"
+    "title": "Mixer - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixerR.png",
     "w": 63,
     "h": 79,
-    "title": "Mixer - Facing right | 音频设备 朝右"
+    "title": "Mixer - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixerRA.png",
     "w": 92,
     "h": 81,
-    "title": "Mixer - Facing right, angled | 音频设备 朝右 斜角"
+    "title": "Mixer - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/projector_stage.png",
     "w": 65,
     "h": 65,
-    "title": "Projector Stage | 音频设备"
+    "title": "Projector Stage"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/sampler.png",
     "w": 90,
     "h": 25,
-    "title": "Sampler | 音频设备"
+    "title": "Sampler"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/stereoDI.png",
     "w": 35,
     "h": 53,
-    "title": "Stereo DI | 音频设备"
+    "title": "Stereo DI"
   }
 ]</mxlibrary>

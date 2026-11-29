@@ -3,90 +3,90 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/IEMwired.png",
     "w": 35,
     "h": 54,
-    "title": "IEM Wired | 舞台监听"
+    "title": "IEM Wired"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/Wedge.png",
     "w": 40,
     "h": 39,
-    "title": "Wedge | 舞台监听"
+    "title": "Wedge"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/WedgeL.png",
     "w": 45,
     "h": 42,
-    "title": "Wedge - Facing left | 舞台监听 朝左"
+    "title": "Wedge - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/WedgeLA.png",
     "w": 54,
     "h": 48,
-    "title": "Wedge - Facing left, angled | 舞台监听 朝左 斜角"
+    "title": "Wedge - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/WedgeR.png",
     "w": 45,
     "h": 42,
-    "title": "Wedge - Facing right | 舞台监听 朝右"
+    "title": "Wedge - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/WedgeRA.png",
     "w": 54,
     "h": 48,
-    "title": "Wedge - Facing right, angled | 舞台监听 朝右 斜角"
+    "title": "Wedge - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/in_ear.png",
     "w": 42,
     "h": 72,
-    "title": "In Ear | 舞台监听"
+    "title": "In Ear"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sys.png",
     "w": 45,
     "h": 42,
-    "title": "Personal Sys | 舞台监听"
+    "title": "Personal Sys"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sysL.png",
     "w": 27,
     "h": 61,
-    "title": "Personal Sys - Facing left | 舞台监听 朝左"
+    "title": "Personal Sys - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sysLA.png",
     "w": 50,
     "h": 47,
-    "title": "Personal Sys - Facing left, angled | 舞台监听 朝左 斜角"
+    "title": "Personal Sys - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sysR.png",
     "w": 27,
     "h": 59,
-    "title": "Personal Sys - Facing right | 舞台监听 朝右"
+    "title": "Personal Sys - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sysRA.png",
     "w": 50,
     "h": 47,
-    "title": "Personal Sys - Facing right, angled | 舞台监听 朝右 斜角"
+    "title": "Personal Sys - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/wedgeB.png",
     "w": 33,
     "h": 48,
-    "title": "Wedge - Back view | 舞台监听 背面"
+    "title": "Wedge - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/wedgeLB.png",
     "w": 54,
     "h": 56,
-    "title": "Wedge - Facing left, rear angle | 舞台监听 朝左 后斜角"
+    "title": "Wedge - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/wedgeRB.png",
     "w": 54,
     "h": 56,
-    "title": "Wedge - Facing right, rear angle | 舞台监听 朝右 后斜角"
+    "title": "Wedge - Facing right, rear angle"
   }
 ]</mxlibrary>

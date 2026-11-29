@@ -3,48 +3,48 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_bold.png",
     "w": 32,
     "h": 32,
-    "title": "icon_bold"
+    "title": "Icon Bold"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_color.png",
     "w": 32,
     "h": 32,
-    "title": "icon_color"
+    "title": "Icon Color"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_edit.png",
     "w": 32,
     "h": 32,
-    "title": "icon_edit"
+    "title": "Icon Edit"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_font.png",
     "w": 32,
     "h": 32,
-    "title": "icon_font"
+    "title": "Icon Font"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_smaller.png",
     "w": 32,
     "h": 32,
-    "title": "icon_smaller"
+    "title": "Icon Smaller"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/iconmask.png",
     "w": 128,
     "h": 128,
-    "title": "iconmask"
+    "title": "Icon Mask"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/shade.png",
     "w": 75,
     "h": 75,
-    "title": "shade"
+    "title": "Shade"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/shademask.png",
     "w": 75,
     "h": 75,
-    "title": "shademask"
+    "title": "Shade Mask"
   }
 ]</mxlibrary>

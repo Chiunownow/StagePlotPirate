@@ -3,49 +3,49 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/Bassdrum.png",
     "w": 54,
     "h": 55,
-    "title": "Bassdrum"
+    "title": "Bass Drum"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/BassdrumB.png",
     "w": 59,
     "h": 41,
-    "title": "BassdrumB"
+    "title": "Bass Drum - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/BassdrumL.png",
     "w": 55,
     "h": 63,
-    "title": "BassdrumL"
+    "title": "Bass Drum - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/BassdrumLA.png",
     "w": 60,
     "h": 60,
-    "title": "BassdrumLA"
+    "title": "Bass Drum - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/BassdrumLB.png",
     "w": 60,
     "h": 57,
-    "title": "BassdrumLB"
+    "title": "Bass Drum - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/BassdrumR.png",
     "w": 55,
     "h": 63,
-    "title": "BassdrumR"
+    "title": "Bass Drum - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/BassdrumRA.png",
     "w": 60,
     "h": 60,
-    "title": "BassdrumRA"
+    "title": "Bass Drum - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/BassdrumRB.png",
     "w": 60,
     "h": 57,
-    "title": "BassdrumRB"
+    "title": "Bass Drum - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/Cowbell.png",
@@ -57,336 +57,336 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/DrummerAfrican.png",
     "w": 60,
     "h": 87,
-    "title": "DrummerAfrican"
+    "title": "Drummer African"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/DrummerAfricanL.png",
     "w": 82,
     "h": 69,
-    "title": "DrummerAfricanL"
+    "title": "Drummer African - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/DrummerAfricanLA.png",
     "w": 75,
     "h": 88,
-    "title": "DrummerAfricanLA"
+    "title": "Drummer African - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/DrummerAfricanR.png",
     "w": 75,
     "h": 75,
-    "title": "DrummerAfricanR"
+    "title": "Drummer African - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/DrummerAfricanRA.png",
     "w": 68,
     "h": 79,
-    "title": "DrummerAfricanRA"
+    "title": "Drummer African - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/FourToms.png",
     "w": 185,
     "h": 122,
-    "title": "FourToms"
+    "title": "Four Toms"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/FourTomsL.png",
     "w": 122,
     "h": 185,
-    "title": "FourTomsL"
+    "title": "Four Toms - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/FourTomsLA.png",
     "w": 140,
     "h": 157,
-    "title": "FourTomsLA"
+    "title": "Four Toms - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/FourTomsR.png",
     "w": 117,
     "h": 189,
-    "title": "FourTomsR"
+    "title": "Four Toms - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/FourTomsRA.png",
     "w": 180,
     "h": 131,
-    "title": "FourTomsRA"
+    "title": "Four Toms - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/ThreeToms.png",
     "w": 198,
     "h": 122,
-    "title": "ThreeToms"
+    "title": "Three Toms"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/ThreeTomsL.png",
     "w": 125,
     "h": 207,
-    "title": "ThreeTomsL"
+    "title": "Three Toms - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/ThreeTomsLA.png",
     "w": 194,
     "h": 131,
-    "title": "ThreeTomsLA"
+    "title": "Three Toms - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/ThreeTomsR.png",
     "w": 125,
     "h": 189,
-    "title": "ThreeTomsR"
+    "title": "Three Toms - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/ThreeTomsRA.png",
     "w": 162,
     "h": 152,
-    "title": "ThreeTomsRA"
+    "title": "Three Toms - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/TwoToms.png",
     "w": 171,
     "h": 110,
-    "title": "TwoToms"
+    "title": "Two Toms"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/TwoTomsL.png",
     "w": 105,
     "h": 158,
-    "title": "TwoTomsL"
+    "title": "Two Toms - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/TwoTomsLA.png",
     "w": 140,
     "h": 155,
-    "title": "TwoTomsLA"
+    "title": "Two Toms - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/TwoTomsR.png",
     "w": 112,
     "h": 180,
-    "title": "TwoTomsR"
+    "title": "Two Toms - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/TwoTomsRA.png",
     "w": 182,
     "h": 132,
-    "title": "TwoTomsRA"
+    "title": "Two Toms - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/crash.png",
     "w": 62,
     "h": 66,
-    "title": "crash"
+    "title": "Crash"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/cymbal.png",
     "w": 46,
     "h": 63,
-    "title": "cymbal"
+    "title": "Cymbal"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/cymbalLA.png",
     "w": 42,
     "h": 63,
-    "title": "cymbalLA"
+    "title": "Cymbal - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/cymbalRA.png",
     "w": 42,
     "h": 63,
-    "title": "cymbalRA"
+    "title": "Cymbal - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/doublekick.png",
     "w": 189,
     "h": 143,
-    "title": "doublekick"
+    "title": "Double Kick"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/doublekickL.png",
     "w": 143,
     "h": 203,
-    "title": "doublekickL"
+    "title": "Double Kick - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/doublekickLA.png",
     "w": 203,
     "h": 158,
-    "title": "doublekickLA"
+    "title": "Double Kick - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/doublekickR.png",
     "w": 133,
     "h": 203,
-    "title": "doublekickR"
+    "title": "Double Kick - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/doublekickRA.png",
     "w": 151,
     "h": 185,
-    "title": "doublekickRA"
+    "title": "Double Kick - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/drummat.png",
     "w": 152,
     "h": 129,
-    "title": "drummat"
+    "title": "Drummat"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/drummer.png",
     "w": 59,
     "h": 72,
-    "title": "drummer"
+    "title": "Drummer"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/drummerL.png",
     "w": 72,
     "h": 59,
-    "title": "drummerL"
+    "title": "Drummer - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/drummerLA.png",
     "w": 54,
     "h": 74,
-    "title": "drummerLA"
+    "title": "Drummer - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/drummerR.png",
     "w": 72,
     "h": 63,
-    "title": "drummerR"
+    "title": "Drummer - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/drummerRA.png",
     "w": 69,
     "h": 63,
-    "title": "drummerRA"
+    "title": "Drummer - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/drumshield_one.png",
     "w": 192,
     "h": 157,
-    "title": "drumshield_one"
+    "title": "Drum Shield One"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/drumshield_three.png",
     "w": 192,
     "h": 115,
-    "title": "drumshield_three"
+    "title": "Drum Shield Three"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/drumshield_two.png",
     "w": 200,
     "h": 132,
-    "title": "drumshield_two"
+    "title": "Drum Shield Two"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/edrums.png",
     "w": 161,
     "h": 110,
-    "title": "edrums"
+    "title": "Edrums"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/edrumsL.png",
     "w": 105,
     "h": 154,
-    "title": "edrumsL"
+    "title": "Edrums - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/edrumsLA.png",
     "w": 156,
     "h": 140,
-    "title": "edrumsLA"
+    "title": "Edrums - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/edrumsR.png",
     "w": 110,
     "h": 171,
-    "title": "edrumsR"
+    "title": "Edrums - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/edrumsRA.png",
     "w": 164,
     "h": 130,
-    "title": "edrumsRA"
+    "title": "Edrums - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/floortom.png",
     "w": 49,
     "h": 63,
-    "title": "floortom"
+    "title": "Floor Tom"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/hihat.png",
     "w": 48,
     "h": 56,
-    "title": "hihat"
+    "title": "Hihat"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/kick.png",
     "w": 77,
     "h": 71,
-    "title": "kick"
+    "title": "Kick"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/ride.png",
     "w": 68,
     "h": 98,
-    "title": "ride"
+    "title": "Ride"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/rototomset.png",
     "w": 198,
     "h": 157,
-    "title": "rototomset"
+    "title": "Roto Tom Set"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/rototomsetL.png",
     "w": 189,
     "h": 230,
-    "title": "rototomsetL"
+    "title": "Roto Tom Set - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/rototomsetLA.png",
     "w": 185,
     "h": 158,
-    "title": "rototomsetLA"
+    "title": "Roto Tom Set - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/rototomsetR.png",
     "w": 177,
     "h": 225,
-    "title": "rototomsetR"
+    "title": "Roto Tom Set - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/rototomsetRA.png",
     "w": 200,
     "h": 185,
-    "title": "rototomsetRA"
+    "title": "Roto Tom Set - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/snare.png",
     "w": 43,
     "h": 59,
-    "title": "snare"
+    "title": "Snare"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/throne.png",
     "w": 45,
     "h": 52,
-    "title": "throne"
+    "title": "Throne"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/tom1.png",
     "w": 50,
     "h": 48,
-    "title": "tom1"
+    "title": "Tom 1"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/drum/tom2.png",
     "w": 53,
     "h": 55,
-    "title": "tom2"
+    "title": "Tom 2"
   }
 ]</mxlibrary>

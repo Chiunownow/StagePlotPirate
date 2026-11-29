@@ -3,78 +3,78 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/DrumMachine.png",
     "w": 30,
     "h": 30,
-    "title": "DrumMachine"
+    "title": "Drum Machine"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/DrumMachineB.png",
     "w": 30,
     "h": 36,
-    "title": "DrumMachineB"
+    "title": "Drum Machine - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/DrumMachineL.png",
     "w": 37,
     "h": 32,
-    "title": "DrumMachineL"
+    "title": "Drum Machine - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/DrumMachineLA.png",
     "w": 40,
     "h": 40,
-    "title": "DrumMachineLA"
+    "title": "Drum Machine - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/DrumMachineLB.png",
     "w": 40,
     "h": 41,
-    "title": "DrumMachineLB"
+    "title": "Drum Machine - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/DrumMachineR.png",
     "w": 36,
     "h": 32,
-    "title": "DrumMachineR"
+    "title": "Drum Machine - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/DrumMachineRA.png",
     "w": 40,
     "h": 39,
-    "title": "DrumMachineRA"
+    "title": "Drum Machine - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/DrumMachineRB.png",
     "w": 40,
     "h": 42,
-    "title": "DrumMachineRB"
+    "title": "Drum Machine - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/guitarsynth.png",
     "w": 57,
     "h": 23,
-    "title": "guitarsynth"
+    "title": "Guitar Synth"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/guitarsynthL.png",
     "w": 28,
     "h": 50,
-    "title": "guitarsynthL"
+    "title": "Guitar Synth - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/guitarsynthLA.png",
     "w": 56,
     "h": 43,
-    "title": "guitarsynthLA"
+    "title": "Guitar Synth - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/guitarsynthR.png",
     "w": 29,
     "h": 50,
-    "title": "guitarsynthR"
+    "title": "Guitar Synth - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/synth/guitarsynthRA.png",
     "w": 56,
     "h": 44,
-    "title": "guitarsynthRA"
+    "title": "Guitar Synth - Facing right, angled"
   }
 ]</mxlibrary>

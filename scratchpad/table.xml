@@ -9,43 +9,43 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboB.png",
     "w": 100,
     "h": 36,
-    "title": "GoboB"
+    "title": "Gobo - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboL.png",
     "w": 29,
     "h": 110,
-    "title": "GoboL"
+    "title": "Gobo - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboLA.png",
     "w": 103,
     "h": 79,
-    "title": "GoboLA"
+    "title": "Gobo - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboLB.png",
     "w": 100,
     "h": 78,
-    "title": "GoboLB"
+    "title": "Gobo - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboR.png",
     "w": 29,
     "h": 110,
-    "title": "GoboR"
+    "title": "Gobo - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboRA.png",
     "w": 103,
     "h": 79,
-    "title": "GoboRA"
+    "title": "Gobo - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboRB.png",
     "w": 100,
     "h": 78,
-    "title": "GoboRB"
+    "title": "Gobo - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/Leslie.png",
@@ -57,25 +57,25 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/LeslieL.png",
     "w": 48,
     "h": 59,
-    "title": "LeslieL"
+    "title": "Leslie - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/LeslieLA.png",
     "w": 65,
     "h": 72,
-    "title": "LeslieLA"
+    "title": "Leslie - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/LeslieR.png",
     "w": 48,
     "h": 59,
-    "title": "LeslieR"
+    "title": "Leslie - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/LeslieRA.png",
     "w": 65,
     "h": 72,
-    "title": "LeslieRA"
+    "title": "Leslie - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/Table.png",
@@ -87,13 +87,13 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/TableLA.png",
     "w": 72,
     "h": 70,
-    "title": "TableLA"
+    "title": "Table - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/TableRA.png",
     "w": 72,
     "h": 70,
-    "title": "TableRA"
+    "title": "Table - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/Tamborim.png",
@@ -111,150 +111,150 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium.png",
     "w": 80,
     "h": 48,
-    "title": "podium"
+    "title": "Podium"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumB.png",
     "w": 80,
     "h": 42,
-    "title": "podiumB"
+    "title": "Podium - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumL.png",
     "w": 41,
     "h": 85,
-    "title": "podiumL"
+    "title": "Podium - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumLA.png",
     "w": 80,
     "h": 77,
-    "title": "podiumLA"
+    "title": "Podium - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumLB.png",
     "w": 85,
     "h": 72,
-    "title": "podiumLB"
+    "title": "Podium - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumR.png",
     "w": 41,
     "h": 85,
-    "title": "podiumR"
+    "title": "Podium - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumRA.png",
     "w": 80,
     "h": 77,
-    "title": "podiumRA"
+    "title": "Podium - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumRB.png",
     "w": 85,
     "h": 72,
-    "title": "podiumRB"
+    "title": "Podium - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_mic.png",
     "w": 80,
     "h": 52,
-    "title": "podium_mic"
+    "title": "Podium Mic"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micB.png",
     "w": 80,
     "h": 50,
-    "title": "podium_micB"
+    "title": "Podium Mic - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micL.png",
     "w": 40,
     "h": 85,
-    "title": "podium_micL"
+    "title": "Podium Mic - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micLA.png",
     "w": 80,
     "h": 78,
-    "title": "podium_micLA"
+    "title": "Podium Mic - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micLB.png",
     "w": 85,
     "h": 72,
-    "title": "podium_micLB"
+    "title": "Podium Mic - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micR.png",
     "w": 40,
     "h": 85,
-    "title": "podium_micR"
+    "title": "Podium Mic - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micRA.png",
     "w": 80,
     "h": 78,
-    "title": "podium_micRA"
+    "title": "Podium Mic - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micRB.png",
     "w": 85,
     "h": 72,
-    "title": "podium_micRB"
+    "title": "Podium Mic - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectable.png",
     "w": 138,
     "h": 59,
-    "title": "rectable"
+    "title": "Rectable"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectableL.png",
     "w": 58,
     "h": 140,
-    "title": "rectableL"
+    "title": "Rectable - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectableLA.png",
     "w": 148,
     "h": 116,
-    "title": "rectableLA"
+    "title": "Rectable - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectableR.png",
     "w": 58,
     "h": 140,
-    "title": "rectableR"
+    "title": "Rectable - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectableRA.png",
     "w": 148,
     "h": 116,
-    "title": "rectableRA"
+    "title": "Rectable - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/roundtable.png",
     "w": 60,
     "h": 62,
-    "title": "roundtable"
+    "title": "Round Table"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/tamboradomenicana.png",
     "w": 45,
     "h": 34,
-    "title": "tamboradomenicana"
+    "title": "Tambora Dominicana"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/tamboralegre.png",
     "w": 40,
     "h": 43,
-    "title": "tamboralegre"
+    "title": "Tambora Alegre"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/tarabuka.png",
     "w": 40,
     "h": 45,
-    "title": "tarabuka"
+    "title": "Tarabuka"
   }
 ]</mxlibrary>

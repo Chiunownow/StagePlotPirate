@@ -9,73 +9,73 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/AccordionL.png",
     "w": 26,
     "h": 63,
-    "title": "AccordionL"
+    "title": "Accordion - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/AccordionLA.png",
     "w": 59,
     "h": 47,
-    "title": "AccordionLA"
+    "title": "Accordion - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/AccordionR.png",
     "w": 26,
     "h": 63,
-    "title": "AccordionR"
+    "title": "Accordion - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/AccordionRA.png",
     "w": 50,
     "h": 59,
-    "title": "AccordionRA"
+    "title": "Accordion - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/ApexStand.png",
     "w": 60,
     "h": 55,
-    "title": "ApexStand"
+    "title": "Apex Stand"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/ApexStandB.png",
     "w": 50,
     "h": 65,
-    "title": "ApexStandB"
+    "title": "Apex Stand - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/ApexStandL.png",
     "w": 45,
     "h": 77,
-    "title": "ApexStandL"
+    "title": "Apex Stand - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/ApexStandLA.png",
     "w": 50,
     "h": 71,
-    "title": "ApexStandLA"
+    "title": "Apex Stand - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/ApexStandLB.png",
     "w": 50,
     "h": 83,
-    "title": "ApexStandLB"
+    "title": "Apex Stand - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/ApexStandR.png",
     "w": 45,
     "h": 77,
-    "title": "ApexStandR"
+    "title": "Apex Stand - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/ApexStandRA.png",
     "w": 50,
     "h": 71,
-    "title": "ApexStandRA"
+    "title": "Apex Stand - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/ApexStandRB.png",
     "w": 50,
     "h": 83,
-    "title": "ApexStandRB"
+    "title": "Apex Stand - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Celesta.png",
@@ -87,43 +87,43 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/CelestaB.png",
     "w": 99,
     "h": 67,
-    "title": "CelestaB"
+    "title": "Celesta - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/CelestaL.png",
     "w": 60,
     "h": 99,
-    "title": "CelestaL"
+    "title": "Celesta - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/CelestaLA.png",
     "w": 108,
     "h": 102,
-    "title": "CelestaLA"
+    "title": "Celesta - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/CelestaLB.png",
     "w": 108,
     "h": 99,
-    "title": "CelestaLB"
+    "title": "Celesta - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/CelestaR.png",
     "w": 60,
     "h": 99,
-    "title": "CelestaR"
+    "title": "Celesta - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/CelestaRA.png",
     "w": 108,
     "h": 102,
-    "title": "CelestaRA"
+    "title": "Celesta - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/CelestaRB.png",
     "w": 108,
     "h": 99,
-    "title": "CelestaRB"
+    "title": "Celesta - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Fantom.png",
@@ -135,247 +135,247 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/FantomB.png",
     "w": 110,
     "h": 38,
-    "title": "FantomB"
+    "title": "Fantom - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/FantomL.png",
     "w": 40,
     "h": 115,
-    "title": "FantomL"
+    "title": "Fantom - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/FantomLA.png",
     "w": 115,
     "h": 91,
-    "title": "FantomLA"
+    "title": "Fantom - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/FantomLB.png",
     "w": 120,
     "h": 89,
-    "title": "FantomLB"
+    "title": "Fantom - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/FantomR.png",
     "w": 39,
     "h": 114,
-    "title": "FantomR"
+    "title": "Fantom - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/FantomRA.png",
     "w": 116,
     "h": 91,
-    "title": "FantomRA"
+    "title": "Fantom - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/FantomRB.png",
     "w": 120,
     "h": 87,
-    "title": "FantomRB"
+    "title": "Fantom - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Hammond-SK1.png",
     "w": 104,
     "h": 32,
-    "title": "Hammond-SK1"
+    "title": "Hammond SK 1"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Hammond-SK1B.png",
     "w": 104,
     "h": 34,
-    "title": "Hammond-SK1B"
+    "title": "Hammond SK 1 - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Hammond-SK1L.png",
     "w": 36,
     "h": 104,
-    "title": "Hammond-SK1L"
+    "title": "Hammond SK 1 - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Hammond-SK1LA.png",
     "w": 110,
     "h": 77,
-    "title": "Hammond-SK1LA"
+    "title": "Hammond SK 1 - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Hammond-SK1LB.png",
     "w": 110,
     "h": 89,
-    "title": "Hammond-SK1LB"
+    "title": "Hammond SK 1 - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Hammond-SK1R.png",
     "w": 35,
     "h": 104,
-    "title": "Hammond-SK1R"
+    "title": "Hammond SK 1 - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Hammond-SK1RA.png",
     "w": 110,
     "h": 74,
-    "title": "Hammond-SK1RA"
+    "title": "Hammond SK 1 - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Hammond-SK1RB.png",
     "w": 110,
     "h": 79,
-    "title": "Hammond-SK1RB"
+    "title": "Hammond SK 1 - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondB3.png",
     "w": 135,
     "h": 116,
-    "title": "HammondB3"
+    "title": "Hammond B 3"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondB3L.png",
     "w": 140,
     "h": 133,
-    "title": "HammondB3L"
+    "title": "Hammond B 3 - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondB3LA.png",
     "w": 155,
     "h": 152,
-    "title": "HammondB3LA"
+    "title": "Hammond B 3 - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondB3R.png",
     "w": 145,
     "h": 130,
-    "title": "HammondB3R"
+    "title": "Hammond B 3 - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondB3RA.png",
     "w": 170,
     "h": 155,
-    "title": "HammondB3RA"
+    "title": "Hammond B 3 - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondB3back.png",
     "w": 130,
     "h": 150,
-    "title": "HammondB3back"
+    "title": "Hammond B 3 Back"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondB3backLA.png",
     "w": 180,
     "h": 190,
-    "title": "HammondB3backLA"
+    "title": "Hammond B 3 Back - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondB3backRA.png",
     "w": 170,
     "h": 194,
-    "title": "HammondB3backRA"
+    "title": "Hammond B 3 Back - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondC.png",
     "w": 124,
     "h": 54,
-    "title": "HammondC"
+    "title": "Hammond C"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondCB.png",
     "w": 124,
     "h": 57,
-    "title": "HammondCB"
+    "title": "Hammond CB"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondCL.png",
     "w": 36,
     "h": 135,
-    "title": "HammondCL"
+    "title": "Hammond CL"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondCLA.png",
     "w": 122,
     "h": 105,
-    "title": "HammondCLA"
+    "title": "Hammond CLA"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondCLB.png",
     "w": 131,
     "h": 115,
-    "title": "HammondCLB"
+    "title": "Hammond CLB"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondCR.png",
     "w": 37,
     "h": 135,
-    "title": "HammondCR"
+    "title": "Hammond CR"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondCRA.png",
     "w": 122,
     "h": 104,
-    "title": "HammondCRA"
+    "title": "Hammond CRA"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/HammondCRB.png",
     "w": 131,
     "h": 115,
-    "title": "HammondCRB"
+    "title": "Hammond CRB"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KeyAmpL.png",
     "w": 26,
     "h": 56,
-    "title": "KeyAmpL"
+    "title": "Key Amp - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KeyAmpR.png",
     "w": 27,
     "h": 56,
-    "title": "KeyAmpR"
+    "title": "Key Amp - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KorgSV-1.png",
     "w": 140,
     "h": 31,
-    "title": "KorgSV-1"
+    "title": "Korg SV 1"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KorgSV-1B.png",
     "w": 140,
     "h": 36,
-    "title": "KorgSV-1B"
+    "title": "Korg SV 1 - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KorgSV-1L.png",
     "w": 37,
     "h": 130,
-    "title": "KorgSV-1L"
+    "title": "Korg SV 1 - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KorgSV-1LA.png",
     "w": 135,
     "h": 82,
-    "title": "KorgSV-1LA"
+    "title": "Korg SV 1 - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KorgSV-1LB.png",
     "w": 135,
     "h": 102,
-    "title": "KorgSV-1LB"
+    "title": "Korg SV 1 - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KorgSV-1R.png",
     "w": 37,
     "h": 130,
-    "title": "KorgSV-1R"
+    "title": "Korg SV 1 - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KorgSV-1RA.png",
     "w": 135,
     "h": 85,
-    "title": "KorgSV-1RA"
+    "title": "Korg SV 1 - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/KorgSV-1RB.png",
     "w": 135,
     "h": 92,
-    "title": "KorgSV-1RB"
+    "title": "Korg SV 1 - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Mellotron.png",
@@ -387,187 +387,187 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/MellotronB.png",
     "w": 130,
     "h": 66,
-    "title": "MellotronB"
+    "title": "Mellotron - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/MellotronL.png",
     "w": 67,
     "h": 135,
-    "title": "MellotronL"
+    "title": "Mellotron - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/MellotronLA.png",
     "w": 135,
     "h": 122,
-    "title": "MellotronLA"
+    "title": "Mellotron - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/MellotronLB.png",
     "w": 145,
     "h": 122,
-    "title": "MellotronLB"
+    "title": "Mellotron - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/MellotronR.png",
     "w": 67,
     "h": 135,
-    "title": "MellotronR"
+    "title": "Mellotron - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/MellotronRA.png",
     "w": 135,
     "h": 114,
-    "title": "MellotronRA"
+    "title": "Mellotron - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/MellotronRB.png",
     "w": 145,
     "h": 121,
-    "title": "MellotronRB"
+    "title": "Mellotron - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NordStage88.png",
     "w": 130,
     "h": 53,
-    "title": "NordStage88"
+    "title": "Nord Stage 88"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NordStage88B.png",
     "w": 130,
     "h": 52,
-    "title": "NordStage88B"
+    "title": "Nord Stage 88 - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NordStage88L.png",
     "w": 48,
     "h": 130,
-    "title": "NordStage88L"
+    "title": "Nord Stage 88 - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NordStage88LA.png",
     "w": 130,
     "h": 96,
-    "title": "NordStage88LA"
+    "title": "Nord Stage 88 - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NordStage88LB.png",
     "w": 130,
     "h": 101,
-    "title": "NordStage88LB"
+    "title": "Nord Stage 88 - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NordStage88R.png",
     "w": 46,
     "h": 130,
-    "title": "NordStage88R"
+    "title": "Nord Stage 88 - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NordStage88RA.png",
     "w": 130,
     "h": 95,
-    "title": "NordStage88RA"
+    "title": "Nord Stage 88 - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NordStage88RB.png",
     "w": 135,
     "h": 97,
-    "title": "NordStage88RB"
+    "title": "Nord Stage 88 - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NovationMKII.png",
     "w": 104,
     "h": 36,
-    "title": "NovationMKII"
+    "title": "Novation MKII"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NovationMKIIB.png",
     "w": 104,
     "h": 35,
-    "title": "NovationMKIIB"
+    "title": "Novation MKIIB"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NovationMKIIL.png",
     "w": 42,
     "h": 104,
-    "title": "NovationMKIIL"
+    "title": "Novation MKIIL"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NovationMKIILA.png",
     "w": 110,
     "h": 77,
-    "title": "NovationMKIILA"
+    "title": "Novation MKIILA"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NovationMKIILB.png",
     "w": 110,
     "h": 81,
-    "title": "NovationMKIILB"
+    "title": "Novation MKIILB"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NovationMKIIR.png",
     "w": 40,
     "h": 104,
-    "title": "NovationMKIIR"
+    "title": "Novation MKIIR"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NovationMKIIRA.png",
     "w": 110,
     "h": 78,
-    "title": "NovationMKIIRA"
+    "title": "Novation MKIIRA"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/NovationMKIIRB.png",
     "w": 110,
     "h": 79,
-    "title": "NovationMKIIRB"
+    "title": "Novation MKIIRB"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/PianoSynth.png",
     "w": 124,
     "h": 55,
-    "title": "PianoSynth"
+    "title": "Piano Synth"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/PianoSynthB.png",
     "w": 124,
     "h": 50,
-    "title": "PianoSynthB"
+    "title": "Piano Synth - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/PianoSynthL.png",
     "w": 41,
     "h": 124,
-    "title": "PianoSynthL"
+    "title": "Piano Synth - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/PianoSynthLA.png",
     "w": 123,
     "h": 103,
-    "title": "PianoSynthLA"
+    "title": "Piano Synth - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/PianoSynthLB.png",
     "w": 123,
     "h": 97,
-    "title": "PianoSynthLB"
+    "title": "Piano Synth - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/PianoSynthR.png",
     "w": 40,
     "h": 124,
-    "title": "PianoSynthR"
+    "title": "Piano Synth - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/PianoSynthRA.png",
     "w": 123,
     "h": 103,
-    "title": "PianoSynthRA"
+    "title": "Piano Synth - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/PianoSynthRB.png",
     "w": 123,
     "h": 97,
-    "title": "PianoSynthRB"
+    "title": "Piano Synth - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Rhodes.png",
@@ -579,43 +579,43 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/RhodesB.png",
     "w": 132,
     "h": 72,
-    "title": "RhodesB"
+    "title": "Rhodes - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/RhodesL.png",
     "w": 68,
     "h": 140,
-    "title": "RhodesL"
+    "title": "Rhodes - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/RhodesLA.png",
     "w": 140,
     "h": 118,
-    "title": "RhodesLA"
+    "title": "Rhodes - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/RhodesLB.png",
     "w": 140,
     "h": 119,
-    "title": "RhodesLB"
+    "title": "Rhodes - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/RhodesR.png",
     "w": 68,
     "h": 140,
-    "title": "RhodesR"
+    "title": "Rhodes - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/RhodesRA.png",
     "w": 140,
     "h": 119,
-    "title": "RhodesRA"
+    "title": "Rhodes - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/RhodesRB.png",
     "w": 140,
     "h": 118,
-    "title": "RhodesRB"
+    "title": "Rhodes - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/Wurlitzer.png",
@@ -627,684 +627,684 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/WurlitzerB.png",
     "w": 108,
     "h": 57,
-    "title": "WurlitzerB"
+    "title": "Wurlitzer - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/WurlitzerL.png",
     "w": 48,
     "h": 99,
-    "title": "WurlitzerL"
+    "title": "Wurlitzer - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/WurlitzerLA.png",
     "w": 117,
     "h": 97,
-    "title": "WurlitzerLA"
+    "title": "Wurlitzer - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/WurlitzerLB.png",
     "w": 113,
     "h": 90,
-    "title": "WurlitzerLB"
+    "title": "Wurlitzer - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/WurlitzerR.png",
     "w": 49,
     "h": 99,
-    "title": "WurlitzerR"
+    "title": "Wurlitzer - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/WurlitzerRA.png",
     "w": 117,
     "h": 97,
-    "title": "WurlitzerRA"
+    "title": "Wurlitzer - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/WurlitzerRB.png",
     "w": 113,
     "h": 92,
-    "title": "WurlitzerRB"
+    "title": "Wurlitzer - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/YamahaGT2.png",
     "w": 165,
     "h": 133,
-    "title": "YamahaGT2"
+    "title": "Yamaha GT 2"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/YamahaGT2B.png",
     "w": 165,
     "h": 117,
-    "title": "YamahaGT2B"
+    "title": "Yamaha GT 2 - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/YamahaGT2L.png",
     "w": 123,
     "h": 180,
-    "title": "YamahaGT2L"
+    "title": "Yamaha GT 2 - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/YamahaGT2LA.png",
     "w": 175,
     "h": 141,
-    "title": "YamahaGT2LA"
+    "title": "Yamaha GT 2 - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/YamahaGT2LB.png",
     "w": 170,
     "h": 163,
-    "title": "YamahaGT2LB"
+    "title": "Yamaha GT 2 - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/YamahaGT2R.png",
     "w": 120,
     "h": 165,
-    "title": "YamahaGT2R"
+    "title": "Yamaha GT 2 - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/YamahaGT2RA.png",
     "w": 170,
     "h": 166,
-    "title": "YamahaGT2RA"
+    "title": "Yamaha GT 2 - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/YamahaGT2RB.png",
     "w": 195,
     "h": 141,
-    "title": "YamahaGT2RB"
+    "title": "Yamaha GT 2 - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/accordionist.png",
     "w": 70,
     "h": 63,
-    "title": "accordionist"
+    "title": "Accordionist"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/accordionistB.png",
     "w": 62,
     "h": 59,
-    "title": "accordionistB"
+    "title": "Accordionist - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/accordionistL.png",
     "w": 61,
     "h": 65,
-    "title": "accordionistL"
+    "title": "Accordionist - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/accordionistLA.png",
     "w": 70,
     "h": 71,
-    "title": "accordionistLA"
+    "title": "Accordionist - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/accordionistLB.png",
     "w": 55,
     "h": 69,
-    "title": "accordionistLB"
+    "title": "Accordionist - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/accordionistR.png",
     "w": 60,
     "h": 65,
-    "title": "accordionistR"
+    "title": "Accordionist - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/accordionistRA.png",
     "w": 54,
     "h": 70,
-    "title": "accordionistRA"
+    "title": "Accordionist - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/accordionistRB.png",
     "w": 65,
     "h": 62,
-    "title": "accordionistRB"
+    "title": "Accordionist - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/casio.png",
     "w": 72,
     "h": 25,
-    "title": "casio"
+    "title": "Casio"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/casioB.png",
     "w": 72,
     "h": 24,
-    "title": "casioB"
+    "title": "Casio - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/casioL.png",
     "w": 26,
     "h": 68,
-    "title": "casioL"
+    "title": "Casio - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/casioLA.png",
     "w": 72,
     "h": 53,
-    "title": "casioLA"
+    "title": "Casio - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/casioLB.png",
     "w": 72,
     "h": 50,
-    "title": "casioLB"
+    "title": "Casio - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/casioR.png",
     "w": 26,
     "h": 68,
-    "title": "casioR"
+    "title": "Casio - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/casioRA.png",
     "w": 72,
     "h": 54,
-    "title": "casioRA"
+    "title": "Casio - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/casioRB.png",
     "w": 72,
     "h": 52,
-    "title": "casioRB"
+    "title": "Casio - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/clavinet.png",
     "w": 105,
     "h": 34,
-    "title": "clavinet"
+    "title": "Clavinet"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/clavinetB.png",
     "w": 105,
     "h": 35,
-    "title": "clavinetB"
+    "title": "Clavinet - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/clavinetL.png",
     "w": 35,
     "h": 95,
-    "title": "clavinetL"
+    "title": "Clavinet - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/clavinetLA.png",
     "w": 100,
     "h": 78,
-    "title": "clavinetLA"
+    "title": "Clavinet - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/clavinetLB.png",
     "w": 100,
     "h": 76,
-    "title": "clavinetLB"
+    "title": "Clavinet - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/clavinetR.png",
     "w": 37,
     "h": 95,
-    "title": "clavinetR"
+    "title": "Clavinet - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/clavinetRA.png",
     "w": 100,
     "h": 71,
-    "title": "clavinetRA"
+    "title": "Clavinet - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/clavinetRB.png",
     "w": 100,
     "h": 75,
-    "title": "clavinetRB"
+    "title": "Clavinet - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekey.png",
     "w": 117,
     "h": 59,
-    "title": "doublekey"
+    "title": "Double Key"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeyB.png",
     "w": 117,
     "h": 80,
-    "title": "doublekeyB"
+    "title": "Double Key - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeyL.png",
     "w": 68,
     "h": 117,
-    "title": "doublekeyL"
+    "title": "Double Key - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeyLA.png",
     "w": 131,
     "h": 104,
-    "title": "doublekeyLA"
+    "title": "Double Key - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeyLB.png",
     "w": 126,
     "h": 114,
-    "title": "doublekeyLB"
+    "title": "Double Key - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeyR.png",
     "w": 69,
     "h": 117,
-    "title": "doublekeyR"
+    "title": "Double Key - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeyRA.png",
     "w": 131,
     "h": 106,
-    "title": "doublekeyRA"
+    "title": "Double Key - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeyRB.png",
     "w": 126,
     "h": 119,
-    "title": "doublekeyRB"
+    "title": "Double Key - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeystand.png",
     "w": 90,
     "h": 56,
-    "title": "doublekeystand"
+    "title": "Double Keyboard Stand"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeystandB.png",
     "w": 84,
     "h": 81,
-    "title": "doublekeystandB"
+    "title": "Double Keyboard Stand - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeystandL.png",
     "w": 59,
     "h": 85,
-    "title": "doublekeystandL"
+    "title": "Double Keyboard Stand - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeystandLA.png",
     "w": 95,
     "h": 79,
-    "title": "doublekeystandLA"
+    "title": "Double Keyboard Stand - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeystandLB.png",
     "w": 95,
     "h": 108,
-    "title": "doublekeystandLB"
+    "title": "Double Keyboard Stand - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeystandR.png",
     "w": 59,
     "h": 86,
-    "title": "doublekeystandR"
+    "title": "Double Keyboard Stand - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeystandRA.png",
     "w": 94,
     "h": 77,
-    "title": "doublekeystandRA"
+    "title": "Double Keyboard Stand - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/doublekeystandRB.png",
     "w": 95,
     "h": 113,
-    "title": "doublekeystandRB"
+    "title": "Double Keyboard Stand - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/femkeystand.png",
     "w": 61,
     "h": 57,
-    "title": "femkeystand"
+    "title": "Female Keyboard Stand"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/femkeystandB.png",
     "w": 58,
     "h": 54,
-    "title": "femkeystandB"
+    "title": "Female Keyboard Stand - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/femkeystandL.png",
     "w": 58,
     "h": 82,
-    "title": "femkeystandL"
+    "title": "Female Keyboard Stand - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/femkeystandLA.png",
     "w": 66,
     "h": 63,
-    "title": "femkeystandLA"
+    "title": "Female Keyboard Stand - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/femkeystandLB.png",
     "w": 61,
     "h": 71,
-    "title": "femkeystandLB"
+    "title": "Female Keyboard Stand - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/femkeystandR.png",
     "w": 58,
     "h": 65,
-    "title": "femkeystandR"
+    "title": "Female Keyboard Stand - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/femkeystandRA.png",
     "w": 64,
     "h": 72,
-    "title": "femkeystandRA"
+    "title": "Female Keyboard Stand - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/femkeystandRB.png",
     "w": 66,
     "h": 71,
-    "title": "femkeystandRB"
+    "title": "Female Keyboard Stand - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyamp.png",
     "w": 41,
     "h": 42,
-    "title": "keyamp"
+    "title": "Key Amp"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyampLA.png",
     "w": 45,
     "h": 56,
-    "title": "keyampLA"
+    "title": "Key Amp - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyampRA.png",
     "w": 45,
     "h": 56,
-    "title": "keyampRA"
+    "title": "Key Amp - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyboardist.png",
     "w": 71,
     "h": 67,
-    "title": "keyboardist"
+    "title": "Keyboardist"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyboardistB.png",
     "w": 71,
     "h": 67,
-    "title": "keyboardistB"
+    "title": "Keyboardist - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyboardistL.png",
     "w": 55,
     "h": 71,
-    "title": "keyboardistL"
+    "title": "Keyboardist - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyboardistLA.png",
     "w": 71,
     "h": 75,
-    "title": "keyboardistLA"
+    "title": "Keyboardist - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyboardistLB.png",
     "w": 76,
     "h": 71,
-    "title": "keyboardistLB"
+    "title": "Keyboardist - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyboardistR.png",
     "w": 61,
     "h": 68,
-    "title": "keyboardistR"
+    "title": "Keyboardist - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyboardistRA.png",
     "w": 71,
     "h": 76,
-    "title": "keyboardistRA"
+    "title": "Keyboardist - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keyboardistRB.png",
     "w": 71,
     "h": 76,
-    "title": "keyboardistRB"
+    "title": "Keyboardist - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keynostand.png",
     "w": 125,
     "h": 41,
-    "title": "keynostand"
+    "title": "Keynostand"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keynostandB.png",
     "w": 125,
     "h": 42,
-    "title": "keynostandB"
+    "title": "Keynostand - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keynostandL.png",
     "w": 45,
     "h": 125,
-    "title": "keynostandL"
+    "title": "Keynostand - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keynostandLA.png",
     "w": 134,
     "h": 94,
-    "title": "keynostandLA"
+    "title": "Keynostand - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keynostandLB.png",
     "w": 130,
     "h": 102,
-    "title": "keynostandLB"
+    "title": "Keynostand - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keynostandR.png",
     "w": 44,
     "h": 125,
-    "title": "keynostandR"
+    "title": "Keynostand - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keynostandRA.png",
     "w": 130,
     "h": 92,
-    "title": "keynostandRA"
+    "title": "Keynostand - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keynostandRB.png",
     "w": 130,
     "h": 99,
-    "title": "keynostandRB"
+    "title": "Keynostand - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keystand.png",
     "w": 72,
     "h": 45,
-    "title": "keystand"
+    "title": "Key Stand"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keystandB.png",
     "w": 72,
     "h": 45,
-    "title": "keystandB"
+    "title": "Key Stand - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keystandL.png",
     "w": 39,
     "h": 72,
-    "title": "keystandL"
+    "title": "Key Stand - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keystandLA.png",
     "w": 77,
     "h": 68,
-    "title": "keystandLA"
+    "title": "Key Stand - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keystandLB.png",
     "w": 77,
     "h": 71,
-    "title": "keystandLB"
+    "title": "Key Stand - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keystandR.png",
     "w": 38,
     "h": 72,
-    "title": "keystandR"
+    "title": "Key Stand - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keystandRA.png",
     "w": 77,
     "h": 66,
-    "title": "keystandRA"
+    "title": "Key Stand - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/keystandRB.png",
     "w": 81,
     "h": 76,
-    "title": "keystandRB"
+    "title": "Key Stand - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/rhodeslegs.png",
     "w": 130,
     "h": 59,
-    "title": "rhodeslegs"
+    "title": "Rhodeslegs"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/rhodeslegsB.png",
     "w": 130,
     "h": 70,
-    "title": "rhodeslegsB"
+    "title": "Rhodeslegs - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/rhodeslegsL.png",
     "w": 67,
     "h": 135,
-    "title": "rhodeslegsL"
+    "title": "Rhodeslegs - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/rhodeslegsLA.png",
     "w": 143,
     "h": 114,
-    "title": "rhodeslegsLA"
+    "title": "Rhodeslegs - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/rhodeslegsLB.png",
     "w": 140,
     "h": 132,
-    "title": "rhodeslegsLB"
+    "title": "Rhodeslegs - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/rhodeslegsR.png",
     "w": 67,
     "h": 135,
-    "title": "rhodeslegsR"
+    "title": "Rhodeslegs - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/rhodeslegsRA.png",
     "w": 140,
     "h": 114,
-    "title": "rhodeslegsRA"
+    "title": "Rhodeslegs - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/rhodeslegsRB.png",
     "w": 140,
     "h": 126,
-    "title": "rhodeslegsRB"
+    "title": "Rhodeslegs - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/voyager.png",
     "w": 90,
     "h": 49,
-    "title": "voyager"
+    "title": "Voyager"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/voyagerB.png",
     "w": 90,
     "h": 48,
-    "title": "voyagerB"
+    "title": "Voyager - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/voyagerL.png",
     "w": 45,
     "h": 79,
-    "title": "voyagerL"
+    "title": "Voyager - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/voyagerLA.png",
     "w": 100,
     "h": 84,
-    "title": "voyagerLA"
+    "title": "Voyager - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/voyagerLB.png",
     "w": 100,
     "h": 84,
-    "title": "voyagerLB"
+    "title": "Voyager - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/voyagerR.png",
     "w": 54,
     "h": 93,
-    "title": "voyagerR"
+    "title": "Voyager - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/voyagerRA.png",
     "w": 100,
     "h": 83,
-    "title": "voyagerRA"
+    "title": "Voyager - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/voyagerRB.png",
     "w": 99,
     "h": 85,
-    "title": "voyagerRB"
+    "title": "Voyager - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/yamahaCP70.png",
     "w": 171,
     "h": 132,
-    "title": "yamahaCP70"
+    "title": "Yamaha CP 70"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/yamahaCP70B.png",
     "w": 180,
     "h": 161,
-    "title": "yamahaCP70B"
+    "title": "Yamaha CP 70 - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/yamahaCP70L.png",
     "w": 146,
     "h": 171,
-    "title": "yamahaCP70L"
+    "title": "Yamaha CP 70 - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/yamahaCP70LA.png",
     "w": 176,
     "h": 161,
-    "title": "yamahaCP70LA"
+    "title": "Yamaha CP 70 - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/yamahaCP70LB.png",
     "w": 176,
     "h": 182,
-    "title": "yamahaCP70LB"
+    "title": "Yamaha CP 70 - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/yamahaCP70R.png",
     "w": 142,
     "h": 171,
-    "title": "yamahaCP70R"
+    "title": "Yamaha CP 70 - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/yamahaCP70RA.png",
     "w": 176,
     "h": 159,
-    "title": "yamahaCP70RA"
+    "title": "Yamaha CP 70 - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/keyborad/yamahaCP70RB.png",
     "w": 171,
     "h": 179,
-    "title": "yamahaCP70RB"
+    "title": "Yamaha CP 70 - Facing right, rear angle"
   }
 ]</mxlibrary>

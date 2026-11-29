@@ -3,84 +3,84 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/a_down.png",
     "w": 35,
     "h": 26,
-    "title": "a_down"
+    "title": "Arrow Down"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/a_up.png",
     "w": 35,
     "h": 26,
-    "title": "a_up"
+    "title": "Arrow Up"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/acenter.png",
     "w": 15,
     "h": 15,
-    "title": "acenter"
+    "title": "Center Marker"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjlw.png",
     "w": 25,
     "h": 25,
-    "title": "adjlw"
+    "title": "Adjustment Arrow - Left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjrw.png",
     "w": 25,
     "h": 25,
-    "title": "adjrw"
+    "title": "Adjustment Arrow - Right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjy.png",
     "w": 25,
     "h": 25,
-    "title": "adjy"
+    "title": "Adjustment Arrow - Down"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/aleft.png",
     "w": 15,
     "h": 15,
-    "title": "aleft"
+    "title": "Small Left Arrow"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/aright.png",
     "w": 15,
     "h": 15,
-    "title": "aright"
+    "title": "Small Right Arrow"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/down.png",
     "w": 16,
     "h": 11,
-    "title": "down"
+    "title": "Down"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/icon_bigger.png",
     "w": 32,
     "h": 32,
-    "title": "icon_bigger"
+    "title": "Icon Bigger"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/last.png",
     "w": 26,
     "h": 35,
-    "title": "last"
+    "title": "Last"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/movestage.png",
     "w": 30,
     "h": 60,
-    "title": "movestage"
+    "title": "Move Stage"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/next.png",
     "w": 26,
     "h": 35,
-    "title": "next"
+    "title": "Next"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/up.png",
     "w": 16,
     "h": 10,
-    "title": "up"
+    "title": "Up"
   }
 ]</mxlibrary>

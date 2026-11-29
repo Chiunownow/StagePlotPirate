@@ -340,37 +340,37 @@
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/acenter.png&quot;,
     &quot;w&quot;: 15,
     &quot;h&quot;: 15,
-    &quot;title&quot;: &quot;Acenter&quot;
+    &quot;title&quot;: &quot;Center Marker&quot;
   },
   {
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjlw.png&quot;,
     &quot;w&quot;: 25,
     &quot;h&quot;: 25,
-    &quot;title&quot;: &quot;Adjlw&quot;
+    &quot;title&quot;: &quot;Adjustment Arrow - Left&quot;
   },
   {
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjrw.png&quot;,
     &quot;w&quot;: 25,
     &quot;h&quot;: 25,
-    &quot;title&quot;: &quot;Adjrw&quot;
+    &quot;title&quot;: &quot;Adjustment Arrow - Right&quot;
   },
   {
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjy.png&quot;,
     &quot;w&quot;: 25,
     &quot;h&quot;: 25,
-    &quot;title&quot;: &quot;Adjy&quot;
+    &quot;title&quot;: &quot;Adjustment Arrow - Down&quot;
   },
   {
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/aleft.png&quot;,
     &quot;w&quot;: 15,
     &quot;h&quot;: 15,
-    &quot;title&quot;: &quot;Aleft&quot;
+    &quot;title&quot;: &quot;Small Left Arrow&quot;
   },
   {
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/aright.png&quot;,
     &quot;w&quot;: 15,
     &quot;h&quot;: 15,
-    &quot;title&quot;: &quot;Aright&quot;
+    &quot;title&quot;: &quot;Small Right Arrow&quot;
   },
   {
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/down.png&quot;,
@@ -394,7 +394,7 @@
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/movestage.png&quot;,
     &quot;w&quot;: 30,
     &quot;h&quot;: 60,
-    &quot;title&quot;: &quot;Movestage&quot;
+    &quot;title&quot;: &quot;Move Stage&quot;
   },
   {
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/next.png&quot;,
@@ -442,7 +442,7 @@
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/iconmask.png&quot;,
     &quot;w&quot;: 128,
     &quot;h&quot;: 128,
-    &quot;title&quot;: &quot;Iconmask&quot;
+    &quot;title&quot;: &quot;Icon Mask&quot;
   },
   {
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/shade.png&quot;,
@@ -454,7 +454,7 @@
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/shademask.png&quot;,
     &quot;w&quot;: 75,
     &quot;h&quot;: 75,
-    &quot;title&quot;: &quot;Shademask&quot;
+    &quot;title&quot;: &quot;Shade Mask&quot;
   },
   {
     &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eight.png&quot;,

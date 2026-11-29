@@ -3,25 +3,25 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/BarStoolB.png",
     "w": 48,
     "h": 49,
-    "title": "BarStoolB"
+    "title": "Bar Stool - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/BarStoolLB.png",
     "w": 50,
     "h": 44,
-    "title": "BarStoolLB"
+    "title": "Bar Stool - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/BarStoolRB.png",
     "w": 50,
     "h": 44,
-    "title": "BarStoolRB"
+    "title": "Bar Stool - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/OrchSeat.png",
     "w": 75,
     "h": 112,
-    "title": "OrchSeat"
+    "title": "Orch Seat"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/Stool.png",
@@ -33,186 +33,186 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/StoolLA.png",
     "w": 38,
     "h": 55,
-    "title": "StoolLA"
+    "title": "Stool - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/StoolRA.png",
     "w": 38,
     "h": 55,
-    "title": "StoolRA"
+    "title": "Stool - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstool.png",
     "w": 43,
     "h": 60,
-    "title": "barstool"
+    "title": "Bar Stool"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstoolL.png",
     "w": 50,
     "h": 62,
-    "title": "barstoolL"
+    "title": "Bar Stool - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstoolLA.png",
     "w": 47,
     "h": 59,
-    "title": "barstoolLA"
+    "title": "Bar Stool - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstoolR.png",
     "w": 50,
     "h": 62,
-    "title": "barstoolR"
+    "title": "Bar Stool - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstoolRA.png",
     "w": 47,
     "h": 59,
-    "title": "barstoolRA"
+    "title": "Bar Stool - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chair.png",
     "w": 42,
     "h": 60,
-    "title": "chair"
+    "title": "Chair"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairL.png",
     "w": 52,
     "h": 54,
-    "title": "chairL"
+    "title": "Chair - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairLA.png",
     "w": 55,
     "h": 81,
-    "title": "chairLA"
+    "title": "Chair - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairR.png",
     "w": 52,
     "h": 54,
-    "title": "chairR"
+    "title": "Chair - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairRA.png",
     "w": 55,
     "h": 81,
-    "title": "chairRA"
+    "title": "Chair - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairback.png",
     "w": 44,
     "h": 50,
-    "title": "chairback"
+    "title": "Chairback"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairbackLA.png",
     "w": 60,
     "h": 65,
-    "title": "chairbackLA"
+    "title": "Chairback - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairbackRA.png",
     "w": 60,
     "h": 65,
-    "title": "chairbackRA"
+    "title": "Chairback - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobench.png",
     "w": 68,
     "h": 39,
-    "title": "pianobench"
+    "title": "Piano Bench"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchB.png",
     "w": 68,
     "h": 39,
-    "title": "pianobenchB"
+    "title": "Piano Bench - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchL.png",
     "w": 32,
     "h": 72,
-    "title": "pianobenchL"
+    "title": "Piano Bench - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchLA.png",
     "w": 69,
     "h": 53,
-    "title": "pianobenchLA"
+    "title": "Piano Bench - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchLB.png",
     "w": 69,
     "h": 53,
-    "title": "pianobenchLB"
+    "title": "Piano Bench - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchR.png",
     "w": 32,
     "h": 72,
-    "title": "pianobenchR"
+    "title": "Piano Bench - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchRA.png",
     "w": 69,
     "h": 53,
-    "title": "pianobenchRA"
+    "title": "Piano Bench - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchRB.png",
     "w": 69,
     "h": 53,
-    "title": "pianobenchRB"
+    "title": "Piano Bench - Facing right, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofa.png",
     "w": 200,
     "h": 95,
-    "title": "sofa"
+    "title": "Sofa"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaB.png",
     "w": 200,
     "h": 91,
-    "title": "sofaB"
+    "title": "Sofa - Back view"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaL.png",
     "w": 91,
     "h": 185,
-    "title": "sofaL"
+    "title": "Sofa - Facing left"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaLA.png",
     "w": 200,
     "h": 161,
-    "title": "sofaLA"
+    "title": "Sofa - Facing left, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaLB.png",
     "w": 205,
     "h": 166,
-    "title": "sofaLB"
+    "title": "Sofa - Facing left, rear angle"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaR.png",
     "w": 91,
     "h": 185,
-    "title": "sofaR"
+    "title": "Sofa - Facing right"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaRA.png",
     "w": 200,
     "h": 161,
-    "title": "sofaRA"
+    "title": "Sofa - Facing right, angled"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaRB.png",
     "w": 205,
     "h": 166,
-    "title": "sofaRB"
+    "title": "Sofa - Facing right, rear angle"
   }
 ]</mxlibrary>

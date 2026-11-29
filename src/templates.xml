@@ -1,39 +1,11 @@
 <templates>
     <clibs name="stageplot">
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Set.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/agt.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/alphabet.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/arrow.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/artist.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/bass.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/choir.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/device.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/dj.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/drum.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/egt.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/equipment.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/gt_stand.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/icon.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/io.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/keyborad.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/mic.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/mic_stand.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/monitor.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/music_stand.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/numerical.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/pedal.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/percussion.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/piano.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/pluck.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/power.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/saxphone.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/seat.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/singer.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/speaker.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/string.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/synth.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/table.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/wind.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/performers.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/instruments.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/stage-equipment.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/stage-furniture.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/labels-and-symbols.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/stage-setups.xml</add>
     </clibs>
     <template url="https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/example.xml" title="Stage Plot Example" section="basic" clibs="stageplot" preview="https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/example.png"/>
 </templates>

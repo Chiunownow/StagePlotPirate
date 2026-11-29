@@ -1,0 +1,2074 @@
+<mxlibrary>
+[
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/CDplayer.png&quot;,
+    &quot;w&quot;: 90,
+    &quot;h&quot;: 42,
+    &quot;title&quot;: &quot;CD Player&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/Compressor.png&quot;,
+    &quot;w&quot;: 90,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Compressor&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/DI.png&quot;,
+    &quot;w&quot;: 29,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;DI&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/EQ.png&quot;,
+    &quot;w&quot;: 90,
+    &quot;h&quot;: 26,
+    &quot;title&quot;: &quot;EQ&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/Gates.png&quot;,
+    &quot;w&quot;: 90,
+    &quot;h&quot;: 23,
+    &quot;title&quot;: &quot;Gates&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/Laptop.png&quot;,
+    &quot;w&quot;: 59,
+    &quot;h&quot;: 37,
+    &quot;title&quot;: &quot;Laptop&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopL.png&quot;,
+    &quot;w&quot;: 38,
+    &quot;h&quot;: 59,
+    &quot;title&quot;: &quot;Laptop - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopLA.png&quot;,
+    &quot;w&quot;: 68,
+    &quot;h&quot;: 58,
+    &quot;title&quot;: &quot;Laptop - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopLB.png&quot;,
+    &quot;w&quot;: 68,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Laptop - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopR.png&quot;,
+    &quot;w&quot;: 38,
+    &quot;h&quot;: 59,
+    &quot;title&quot;: &quot;Laptop - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopRA.png&quot;,
+    &quot;w&quot;: 68,
+    &quot;h&quot;: 58,
+    &quot;title&quot;: &quot;Laptop - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/LaptopRB.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 59,
+    &quot;title&quot;: &quot;Laptop - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fan.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 34,
+    &quot;title&quot;: &quot;Fan&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanB.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 44,
+    &quot;title&quot;: &quot;Fan - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanL.png&quot;,
+    &quot;w&quot;: 34,
+    &quot;h&quot;: 42,
+    &quot;title&quot;: &quot;Fan - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanLA.png&quot;,
+    &quot;w&quot;: 42,
+    &quot;h&quot;: 40,
+    &quot;title&quot;: &quot;Fan - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanLB.png&quot;,
+    &quot;w&quot;: 43,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Fan - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanR.png&quot;,
+    &quot;w&quot;: 34,
+    &quot;h&quot;: 42,
+    &quot;title&quot;: &quot;Fan - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanRA.png&quot;,
+    &quot;w&quot;: 42,
+    &quot;h&quot;: 40,
+    &quot;title&quot;: &quot;Fan - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/fanRB.png&quot;,
+    &quot;w&quot;: 43,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Fan - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/ipad.png&quot;,
+    &quot;w&quot;: 37,
+    &quot;h&quot;: 30,
+    &quot;title&quot;: &quot;Ipad&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/ipadLA.png&quot;,
+    &quot;w&quot;: 35,
+    &quot;h&quot;: 45,
+    &quot;title&quot;: &quot;Ipad - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/ipadRA.png&quot;,
+    &quot;w&quot;: 34,
+    &quot;h&quot;: 45,
+    &quot;title&quot;: &quot;Ipad - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/laptopB.png&quot;,
+    &quot;w&quot;: 59,
+    &quot;h&quot;: 41,
+    &quot;title&quot;: &quot;Laptop - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mackie402.png&quot;,
+    &quot;w&quot;: 30,
+    &quot;h&quot;: 36,
+    &quot;title&quot;: &quot;Mackie 402&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixer.png&quot;,
+    &quot;w&quot;: 81,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Mixer&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixerL.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 79,
+    &quot;title&quot;: &quot;Mixer - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixerLA.png&quot;,
+    &quot;w&quot;: 92,
+    &quot;h&quot;: 80,
+    &quot;title&quot;: &quot;Mixer - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixerR.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 79,
+    &quot;title&quot;: &quot;Mixer - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/mixerRA.png&quot;,
+    &quot;w&quot;: 92,
+    &quot;h&quot;: 81,
+    &quot;title&quot;: &quot;Mixer - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/projector_stage.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 65,
+    &quot;title&quot;: &quot;Projector Stage&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/sampler.png&quot;,
+    &quot;w&quot;: 90,
+    &quot;h&quot;: 25,
+    &quot;title&quot;: &quot;Sampler&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/device/stereoDI.png&quot;,
+    &quot;w&quot;: 35,
+    &quot;h&quot;: 53,
+    &quot;title&quot;: &quot;Stereo DI&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/FloorBox.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 31,
+    &quot;title&quot;: &quot;Floor Box&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/Grande.png&quot;,
+    &quot;w&quot;: 90,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Grande&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/LED_Wall.png&quot;,
+    &quot;w&quot;: 450,
+    &quot;h&quot;: 58,
+    &quot;title&quot;: &quot;LED Wall&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/Leg.png&quot;,
+    &quot;w&quot;: 79,
+    &quot;h&quot;: 66,
+    &quot;title&quot;: &quot;Leg&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/Rack.png&quot;,
+    &quot;w&quot;: 43,
+    &quot;h&quot;: 47,
+    &quot;title&quot;: &quot;Rack&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/RackBack.png&quot;,
+    &quot;w&quot;: 43,
+    &quot;h&quot;: 46,
+    &quot;title&quot;: &quot;Rack Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/RackBackLA.png&quot;,
+    &quot;w&quot;: 58,
+    &quot;h&quot;: 65,
+    &quot;title&quot;: &quot;Rack Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/RackBackRA.png&quot;,
+    &quot;w&quot;: 58,
+    &quot;h&quot;: 65,
+    &quot;title&quot;: &quot;Rack Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/RackL.png&quot;,
+    &quot;w&quot;: 43,
+    &quot;h&quot;: 48,
+    &quot;title&quot;: &quot;Rack - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/RackLA.png&quot;,
+    &quot;w&quot;: 56,
+    &quot;h&quot;: 67,
+    &quot;title&quot;: &quot;Rack - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/RackR.png&quot;,
+    &quot;w&quot;: 43,
+    &quot;h&quot;: 49,
+    &quot;title&quot;: &quot;Rack - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/RackRA.png&quot;,
+    &quot;w&quot;: 56,
+    &quot;h&quot;: 67,
+    &quot;title&quot;: &quot;Rack - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/barricade.png&quot;,
+    &quot;w&quot;: 281,
+    &quot;h&quot;: 52,
+    &quot;title&quot;: &quot;Barricade&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/bigband.png&quot;,
+    &quot;w&quot;: 71,
+    &quot;h&quot;: 84,
+    &quot;title&quot;: &quot;Bigband&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/bigband_w.png&quot;,
+    &quot;w&quot;: 71,
+    &quot;h&quot;: 90,
+    &quot;title&quot;: &quot;Bigband W&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/curtainold.png&quot;,
+    &quot;w&quot;: 720,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Curtain Old&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/flightcase.png&quot;,
+    &quot;w&quot;: 68,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Flightcase&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/flightcaseL.png&quot;,
+    &quot;w&quot;: 47,
+    &quot;h&quot;: 74,
+    &quot;title&quot;: &quot;Flightcase - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/flightcaseLA.png&quot;,
+    &quot;w&quot;: 77,
+    &quot;h&quot;: 73,
+    &quot;title&quot;: &quot;Flightcase - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/flightcaseR.png&quot;,
+    &quot;w&quot;: 47,
+    &quot;h&quot;: 74,
+    &quot;title&quot;: &quot;Flightcase - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/flightcaseRA.png&quot;,
+    &quot;w&quot;: 77,
+    &quot;h&quot;: 73,
+    &quot;title&quot;: &quot;Flightcase - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/fronttoback.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 1061,
+    &quot;title&quot;: &quot;Front To Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/legwing.png&quot;,
+    &quot;w&quot;: 26,
+    &quot;h&quot;: 497,
+    &quot;title&quot;: &quot;Legwing&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/oneproj.png&quot;,
+    &quot;w&quot;: 700,
+    &quot;h&quot;: 38,
+    &quot;title&quot;: &quot;Oneproj&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/projectionscreen.png&quot;,
+    &quot;w&quot;: 220,
+    &quot;h&quot;: 36,
+    &quot;title&quot;: &quot;Projection Screen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/projectionscreenwider.png&quot;,
+    &quot;w&quot;: 319,
+    &quot;h&quot;: 36,
+    &quot;title&quot;: &quot;Wide Projection Screen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/projectionscreenwidest.png&quot;,
+    &quot;w&quot;: 418,
+    &quot;h&quot;: 36,
+    &quot;title&quot;: &quot;Widest Projection Screen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/projector_truss.png&quot;,
+    &quot;w&quot;: 720,
+    &quot;h&quot;: 36,
+    &quot;title&quot;: &quot;Projector Truss&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/rf30.png&quot;,
+    &quot;w&quot;: 223,
+    &quot;h&quot;: 17,
+    &quot;title&quot;: &quot;Rf 30&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/riserfront.png&quot;,
+    &quot;w&quot;: 428,
+    &quot;h&quot;: 17,
+    &quot;title&quot;: &quot;Riser Front&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/riserfrontB.png&quot;,
+    &quot;w&quot;: 704,
+    &quot;h&quot;: 69,
+    &quot;title&quot;: &quot;Riser Front - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/riserfrontRA.png&quot;,
+    &quot;w&quot;: 1062,
+    &quot;h&quot;: 704,
+    &quot;title&quot;: &quot;Riser Front - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/rs30.png&quot;,
+    &quot;w&quot;: 10,
+    &quot;h&quot;: 198,
+    &quot;title&quot;: &quot;Rs 30&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/sandbag.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 25,
+    &quot;title&quot;: &quot;Sandbag&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/sandbagL.png&quot;,
+    &quot;w&quot;: 29,
+    &quot;h&quot;: 47,
+    &quot;title&quot;: &quot;Sandbag - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/sandbagLA.png&quot;,
+    &quot;w&quot;: 53,
+    &quot;h&quot;: 39,
+    &quot;title&quot;: &quot;Sandbag - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/sandbagR.png&quot;,
+    &quot;w&quot;: 29,
+    &quot;h&quot;: 47,
+    &quot;title&quot;: &quot;Sandbag - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/sandbagRA.png&quot;,
+    &quot;w&quot;: 53,
+    &quot;h&quot;: 41,
+    &quot;title&quot;: &quot;Sandbag - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stagedgeF.png&quot;,
+    &quot;w&quot;: 1296,
+    &quot;h&quot;: 16,
+    &quot;title&quot;: &quot;Stagedge F&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stagedgeL.png&quot;,
+    &quot;w&quot;: 6,
+    &quot;h&quot;: 864,
+    &quot;title&quot;: &quot;Stagedge - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stagefront.png&quot;,
+    &quot;w&quot;: 1293,
+    &quot;h&quot;: 100,
+    &quot;title&quot;: &quot;Stage Front&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stairs.png&quot;,
+    &quot;w&quot;: 72,
+    &quot;h&quot;: 80,
+    &quot;title&quot;: &quot;Stairs&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stairsL.png&quot;,
+    &quot;w&quot;: 78,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Stairs - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stairsR.png&quot;,
+    &quot;w&quot;: 78,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Stairs - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stairsback.png&quot;,
+    &quot;w&quot;: 72,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;Stairs Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/steps.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 109,
+    &quot;title&quot;: &quot;Steps&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stepsB.png&quot;,
+    &quot;w&quot;: 95,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Steps - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stepsL.png&quot;,
+    &quot;w&quot;: 98,
+    &quot;h&quot;: 100,
+    &quot;title&quot;: &quot;Steps - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/stepsR.png&quot;,
+    &quot;w&quot;: 98,
+    &quot;h&quot;: 100,
+    &quot;title&quot;: &quot;Steps - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/threeproj.png&quot;,
+    &quot;w&quot;: 700,
+    &quot;h&quot;: 38,
+    &quot;title&quot;: &quot;Threeproj&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/truss.png&quot;,
+    &quot;w&quot;: 56,
+    &quot;h&quot;: 90,
+    &quot;title&quot;: &quot;Truss&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/trussq.png&quot;,
+    &quot;w&quot;: 49,
+    &quot;h&quot;: 90,
+    &quot;title&quot;: &quot;Trussq&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/twoproj.png&quot;,
+    &quot;w&quot;: 700,
+    &quot;h&quot;: 34,
+    &quot;title&quot;: &quot;Twoproj&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/updown.png&quot;,
+    &quot;w&quot;: 62,
+    &quot;h&quot;: 818,
+    &quot;title&quot;: &quot;Updown&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/washboard.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;Washboard&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/wingright.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 800,
+    &quot;title&quot;: &quot;Wingright&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/equipment/wingrightL.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 800,
+    &quot;title&quot;: &quot;Wingright - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/doublestand.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Double Stand&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/doublestand_w.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 102,
+    &quot;title&quot;: &quot;Double Stand W&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitaronstand.png&quot;,
+    &quot;w&quot;: 52,
+    &quot;h&quot;: 80,
+    &quot;title&quot;: &quot;Guitar On Stand&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitaronstandL.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 78,
+    &quot;title&quot;: &quot;Guitar On Stand - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitaronstandLA.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 82,
+    &quot;title&quot;: &quot;Guitar On Stand - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitaronstandR.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 66,
+    &quot;title&quot;: &quot;Guitar On Stand - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitaronstandRA.png&quot;,
+    &quot;w&quot;: 51,
+    &quot;h&quot;: 83,
+    &quot;title&quot;: &quot;Guitar On Stand - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarron.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 78,
+    &quot;title&quot;: &quot;Guitarron&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarronRA.png&quot;,
+    &quot;w&quot;: 125,
+    &quot;h&quot;: 34,
+    &quot;title&quot;: &quot;Guitarron - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarstand.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 53,
+    &quot;title&quot;: &quot;Guitar Stand&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarstandB.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 36,
+    &quot;title&quot;: &quot;Guitar Stand - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarstandL.png&quot;,
+    &quot;w&quot;: 44,
+    &quot;h&quot;: 55,
+    &quot;title&quot;: &quot;Guitar Stand - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarstandLA.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Guitar Stand - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarstandLB.png&quot;,
+    &quot;w&quot;: 47,
+    &quot;h&quot;: 47,
+    &quot;title&quot;: &quot;Guitar Stand - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarstandR.png&quot;,
+    &quot;w&quot;: 44,
+    &quot;h&quot;: 55,
+    &quot;title&quot;: &quot;Guitar Stand - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarstandRA.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Guitar Stand - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/guitarstandRB.png&quot;,
+    &quot;w&quot;: 47,
+    &quot;h&quot;: 47,
+    &quot;title&quot;: &quot;Guitar Stand - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/gunrack.png&quot;,
+    &quot;w&quot;: 106,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Gunrack&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/gunrackL.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 120,
+    &quot;title&quot;: &quot;Gunrack - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/gunrackLA.png&quot;,
+    &quot;w&quot;: 105,
+    &quot;h&quot;: 113,
+    &quot;title&quot;: &quot;Gunrack - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/gunrackR.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 120,
+    &quot;title&quot;: &quot;Gunrack - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/gunrackRA.png&quot;,
+    &quot;w&quot;: 105,
+    &quot;h&quot;: 113,
+    &quot;title&quot;: &quot;Gunrack - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/triplestand.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 69,
+    &quot;title&quot;: &quot;Triple Stand&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/triplestand_w.png&quot;,
+    &quot;w&quot;: 66,
+    &quot;h&quot;: 107,
+    &quot;title&quot;: &quot;Triple Stand W&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/waxes.png&quot;,
+    &quot;w&quot;: 106,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Waxes&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/waxesL.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 123,
+    &quot;title&quot;: &quot;Waxes - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/waxesLA.png&quot;,
+    &quot;w&quot;: 105,
+    &quot;h&quot;: 126,
+    &quot;title&quot;: &quot;Waxes - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/waxesR.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 122,
+    &quot;title&quot;: &quot;Waxes - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/gt_stand/waxesRA.png&quot;,
+    &quot;w&quot;: 105,
+    &quot;h&quot;: 127,
+    &quot;title&quot;: &quot;Waxes - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/HDMI.png&quot;,
+    &quot;w&quot;: 52,
+    &quot;h&quot;: 26,
+    &quot;title&quot;: &quot;HDMI&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/NeumannU87suspended.png&quot;,
+    &quot;w&quot;: 25,
+    &quot;h&quot;: 360,
+    &quot;title&quot;: &quot;Neumann U87 Suspended&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/RGB.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 23,
+    &quot;title&quot;: &quot;RGB&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/S-VID.png&quot;,
+    &quot;w&quot;: 26,
+    &quot;h&quot;: 34,
+    &quot;title&quot;: &quot;S-Video&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/VGA.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 31,
+    &quot;title&quot;: &quot;VGA&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLR.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 25,
+    &quot;title&quot;: &quot;XLR&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLRmale.png&quot;,
+    &quot;w&quot;: 51,
+    &quot;h&quot;: 24,
+    &quot;title&quot;: &quot;XLR Male&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLRmerge.png&quot;,
+    &quot;w&quot;: 69,
+    &quot;h&quot;: 49,
+    &quot;title&quot;: &quot;XLR Merge&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLRpowered.png&quot;,
+    &quot;w&quot;: 86,
+    &quot;h&quot;: 29,
+    &quot;title&quot;: &quot;XLR Powered&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/XLRsplitter.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;XLR Splitter&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/doublefemaleXLR.png&quot;,
+    &quot;w&quot;: 56,
+    &quot;h&quot;: 51,
+    &quot;title&quot;: &quot;Double Female XLR&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/doublemaleXLR.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 48,
+    &quot;title&quot;: &quot;Double Male XLR&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/femaleXLRtoquarter.png&quot;,
+    &quot;w&quot;: 92,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Female XLR to Quarter&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/femaleXLRtoquartertrs.png&quot;,
+    &quot;w&quot;: 94,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Female XLR to Quarter TRS&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/maletodoublefemale.png&quot;,
+    &quot;w&quot;: 72,
+    &quot;h&quot;: 86,
+    &quot;title&quot;: &quot;Male To Double Female&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/quartermale.png&quot;,
+    &quot;w&quot;: 70,
+    &quot;h&quot;: 38,
+    &quot;title&quot;: &quot;Quarter Male&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/quartermale_balanced.png&quot;,
+    &quot;w&quot;: 70,
+    &quot;h&quot;: 38,
+    &quot;title&quot;: &quot;Quarter Male Balanced&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/quartertomaleXLR.png&quot;,
+    &quot;w&quot;: 80,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Quarter to Male XLR&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/quartertrstomaleXLR.png&quot;,
+    &quot;w&quot;: 98,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Quarter TRS to Male XLR&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/stagebox12.png&quot;,
+    &quot;w&quot;: 30,
+    &quot;h&quot;: 46,
+    &quot;title&quot;: &quot;Stage Box 12&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/stagebox16.png&quot;,
+    &quot;w&quot;: 30,
+    &quot;h&quot;: 52,
+    &quot;title&quot;: &quot;Stage Box 16&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/stagebox24.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 55,
+    &quot;title&quot;: &quot;Stage Box 24&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/stagebox8.png&quot;,
+    &quot;w&quot;: 30,
+    &quot;h&quot;: 35,
+    &quot;title&quot;: &quot;Stage Box 8&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/io/video.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 34,
+    &quot;title&quot;: &quot;Video&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic/clipon.png&quot;,
+    &quot;w&quot;: 19,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Clipon&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic/cliponRA.png&quot;,
+    &quot;w&quot;: 19,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Clipon - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic/headsetmic.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 37,
+    &quot;title&quot;: &quot;Headset Mic&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic/headsetmicL.png&quot;,
+    &quot;w&quot;: 29,
+    &quot;h&quot;: 45,
+    &quot;title&quot;: &quot;Headset Mic - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic/headsetmicLA.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 41,
+    &quot;title&quot;: &quot;Headset Mic - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic/headsetmicR.png&quot;,
+    &quot;w&quot;: 34,
+    &quot;h&quot;: 45,
+    &quot;title&quot;: &quot;Headset Mic - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic/headsetmicRA.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 44,
+    &quot;title&quot;: &quot;Headset Mic - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic/wired_mic.png&quot;,
+    &quot;w&quot;: 68,
+    &quot;h&quot;: 45,
+    &quot;title&quot;: &quot;Wired Mic&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic/wireless_mic.png&quot;,
+    &quot;w&quot;: 54,
+    &quot;h&quot;: 38,
+    &quot;title&quot;: &quot;Wireless Mic&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Boom57.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 105,
+    &quot;title&quot;: &quot;Boom 57&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Boom57Back.png&quot;,
+    &quot;w&quot;: 53,
+    &quot;h&quot;: 80,
+    &quot;title&quot;: &quot;Boom 57 Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Boom57BackLA.png&quot;,
+    &quot;w&quot;: 78,
+    &quot;h&quot;: 70,
+    &quot;title&quot;: &quot;Boom 57 Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Boom57BackRA.png&quot;,
+    &quot;w&quot;: 70,
+    &quot;h&quot;: 74,
+    &quot;title&quot;: &quot;Boom 57 Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Boom57L.png&quot;,
+    &quot;w&quot;: 90,
+    &quot;h&quot;: 55,
+    &quot;title&quot;: &quot;Boom 57 - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Boom57LA.png&quot;,
+    &quot;w&quot;: 85,
+    &quot;h&quot;: 88,
+    &quot;title&quot;: &quot;Boom 57 - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Boom57R.png&quot;,
+    &quot;w&quot;: 95,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;Boom 57 - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Boom57RA.png&quot;,
+    &quot;w&quot;: 90,
+    &quot;h&quot;: 93,
+    &quot;title&quot;: &quot;Boom 57 - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomLshort.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Boom Lshort&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomLshortBack.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;Boom Lshort Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomLshortBackLA.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Boom Lshort Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomLshortBackRA.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 51,
+    &quot;title&quot;: &quot;Boom Lshort Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomLshortL.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 51,
+    &quot;title&quot;: &quot;Boom Lshort - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomLshortLA.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Boom Lshort - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomLshortR.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 39,
+    &quot;title&quot;: &quot;Boom Lshort - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomLshortRA.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Boom Lshort - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomRshort.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Boom Rshort&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomRshortBack.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;Boom Rshort Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomRshortBackLA.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 51,
+    &quot;title&quot;: &quot;Boom Rshort Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomRshortBackRA.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Boom Rshort Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomRshortL.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 39,
+    &quot;title&quot;: &quot;Boom Rshort - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomRshortLA.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Boom Rshort - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomRshortR.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 51,
+    &quot;title&quot;: &quot;Boom Rshort - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/BoomRshortRA.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Boom Rshort - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Center_Vocal.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 100,
+    &quot;title&quot;: &quot;Center Vocal&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Center_VocalBack.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 67,
+    &quot;title&quot;: &quot;Center Vocal Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Center_VocalBackLA.png&quot;,
+    &quot;w&quot;: 57,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;Center Vocal Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Center_VocalBackRA.png&quot;,
+    &quot;w&quot;: 57,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;Center Vocal Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Center_VocalL.png&quot;,
+    &quot;w&quot;: 77,
+    &quot;h&quot;: 55,
+    &quot;title&quot;: &quot;Center Vocal - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Center_VocalLA.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 94,
+    &quot;title&quot;: &quot;Center Vocal - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Center_VocalR.png&quot;,
+    &quot;w&quot;: 77,
+    &quot;h&quot;: 55,
+    &quot;title&quot;: &quot;Center Vocal - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Center_VocalRA.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 94,
+    &quot;title&quot;: &quot;Center Vocal - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/K&amp;Mstand.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 112,
+    &quot;title&quot;: &quot;K&amp;mstand&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/K&amp;MstandB.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 86,
+    &quot;title&quot;: &quot;K&amp;mstand - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/K&amp;MstandL.png&quot;,
+    &quot;w&quot;: 103,
+    &quot;h&quot;: 70,
+    &quot;title&quot;: &quot;K&amp;mstand - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/K&amp;MstandLA.png&quot;,
+    &quot;w&quot;: 52,
+    &quot;h&quot;: 123,
+    &quot;title&quot;: &quot;K&amp;mstand - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/K&amp;MstandLB.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 82,
+    &quot;title&quot;: &quot;K&amp;mstand - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/K&amp;MstandR.png&quot;,
+    &quot;w&quot;: 103,
+    &quot;h&quot;: 70,
+    &quot;title&quot;: &quot;K&amp;mstand - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/K&amp;MstandRA.png&quot;,
+    &quot;w&quot;: 59,
+    &quot;h&quot;: 136,
+    &quot;title&quot;: &quot;K&amp;mstand - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/K&amp;MstandRB.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 80,
+    &quot;title&quot;: &quot;K&amp;mstand - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_Instrument.png&quot;,
+    &quot;w&quot;: 57,
+    &quot;h&quot;: 125,
+    &quot;title&quot;: &quot;Left Instrument&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_InstrumentBack.png&quot;,
+    &quot;w&quot;: 53,
+    &quot;h&quot;: 100,
+    &quot;title&quot;: &quot;Left Instrument Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_InstrumentBackLA.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 79,
+    &quot;title&quot;: &quot;Left Instrument Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_InstrumentBackRA.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 79,
+    &quot;title&quot;: &quot;Left Instrument Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_InstrumentL.png&quot;,
+    &quot;w&quot;: 115,
+    &quot;h&quot;: 73,
+    &quot;title&quot;: &quot;Left Instrument - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_InstrumentLA.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 119,
+    &quot;title&quot;: &quot;Left Instrument - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_InstrumentR.png&quot;,
+    &quot;w&quot;: 108,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Left Instrument - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_InstrumentRA.png&quot;,
+    &quot;w&quot;: 110,
+    &quot;h&quot;: 97,
+    &quot;title&quot;: &quot;Left Instrument - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_Vocal.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 132,
+    &quot;title&quot;: &quot;Left Vocal&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_VocalBack.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 114,
+    &quot;title&quot;: &quot;Left Vocal Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_VocalBackLA.png&quot;,
+    &quot;w&quot;: 116,
+    &quot;h&quot;: 60,
+    &quot;title&quot;: &quot;Left Vocal Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_VocalBackRA.png&quot;,
+    &quot;w&quot;: 101,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Left Vocal Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_VocalL.png&quot;,
+    &quot;w&quot;: 125,
+    &quot;h&quot;: 60,
+    &quot;title&quot;: &quot;Left Vocal - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_VocalLA.png&quot;,
+    &quot;w&quot;: 115,
+    &quot;h&quot;: 113,
+    &quot;title&quot;: &quot;Left Vocal - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_VocalR.png&quot;,
+    &quot;w&quot;: 125,
+    &quot;h&quot;: 60,
+    &quot;title&quot;: &quot;Left Vocal - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Left_VocalRA.png&quot;,
+    &quot;w&quot;: 125,
+    &quot;h&quot;: 98,
+    &quot;title&quot;: &quot;Left Vocal - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/NeumannU87.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 111,
+    &quot;title&quot;: &quot;Neumann U87&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/NeumannU87B.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 79,
+    &quot;title&quot;: &quot;Neumann U87 - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/NeumannU87L.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 60,
+    &quot;title&quot;: &quot;Neumann U87 - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/NeumannU87LA.png&quot;,
+    &quot;w&quot;: 66,
+    &quot;h&quot;: 109,
+    &quot;title&quot;: &quot;Neumann U87 - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/NeumannU87LB.png&quot;,
+    &quot;w&quot;: 70,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;Neumann U87 - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/NeumannU87R.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Neumann U87 - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/NeumannU87RA.png&quot;,
+    &quot;w&quot;: 57,
+    &quot;h&quot;: 105,
+    &quot;title&quot;: &quot;Neumann U87 - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/NeumannU87RB.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Neumann U87 - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_Instrument.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 119,
+    &quot;title&quot;: &quot;Right Instrument&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_InstrumentBack.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 116,
+    &quot;title&quot;: &quot;Right Instrument Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_InstrumentBackLA.png&quot;,
+    &quot;w&quot;: 105,
+    &quot;h&quot;: 73,
+    &quot;title&quot;: &quot;Right Instrument Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_InstrumentBackRA.png&quot;,
+    &quot;w&quot;: 105,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Right Instrument Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_InstrumentL.png&quot;,
+    &quot;w&quot;: 120,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;Right Instrument - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_InstrumentLA.png&quot;,
+    &quot;w&quot;: 110,
+    &quot;h&quot;: 112,
+    &quot;title&quot;: &quot;Right Instrument - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_InstrumentR.png&quot;,
+    &quot;w&quot;: 115,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;Right Instrument - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_InstrumentRA.png&quot;,
+    &quot;w&quot;: 110,
+    &quot;h&quot;: 95,
+    &quot;title&quot;: &quot;Right Instrument - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_Vocal.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 132,
+    &quot;title&quot;: &quot;Right Vocal&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_VocalBack.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 114,
+    &quot;title&quot;: &quot;Right Vocal Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_VocalBackLA.png&quot;,
+    &quot;w&quot;: 123,
+    &quot;h&quot;: 65,
+    &quot;title&quot;: &quot;Right Vocal Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_VocalBackRA.png&quot;,
+    &quot;w&quot;: 109,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Right Vocal Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_VocalL.png&quot;,
+    &quot;w&quot;: 130,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Right Vocal - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_VocalLA.png&quot;,
+    &quot;w&quot;: 113,
+    &quot;h&quot;: 89,
+    &quot;title&quot;: &quot;Right Vocal - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_VocalR.png&quot;,
+    &quot;w&quot;: 136,
+    &quot;h&quot;: 73,
+    &quot;title&quot;: &quot;Right Vocal - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Right_VocalRA.png&quot;,
+    &quot;w&quot;: 118,
+    &quot;h&quot;: 97,
+    &quot;title&quot;: &quot;Right Vocal - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_Vocal.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 65,
+    &quot;title&quot;: &quot;Straight Vocal&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_VocalL.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 53,
+    &quot;title&quot;: &quot;Straight Vocal - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_VocalLA.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Straight Vocal - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_VocalR.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 53,
+    &quot;title&quot;: &quot;Straight Vocal - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_VocalRA.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 63,
+    &quot;title&quot;: &quot;Straight Vocal - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_short.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 34,
+    &quot;title&quot;: &quot;Straight Short&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_shortBack.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;Straight Short Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_shortL.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Straight Short - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_shortLA.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 33,
+    &quot;title&quot;: &quot;Straight Short - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_shortR.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Straight Short - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/Straight_shortRA.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 33,
+    &quot;title&quot;: &quot;Straight Short - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/drumoverhead.png&quot;,
+    &quot;w&quot;: 46,
+    &quot;h&quot;: 125,
+    &quot;title&quot;: &quot;Drum Overhead&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/drumoverheadLA.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 80,
+    &quot;title&quot;: &quot;Drum Overhead - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/drumoverheadRA.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 80,
+    &quot;title&quot;: &quot;Drum Overhead - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/overhead.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 96,
+    &quot;title&quot;: &quot;Overhead&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/overheadBack.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 58,
+    &quot;title&quot;: &quot;Overhead Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/overheadBackLA.png&quot;,
+    &quot;w&quot;: 46,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Overhead Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/overheadBackRA.png&quot;,
+    &quot;w&quot;: 46,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Overhead Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/overheadL.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 66,
+    &quot;title&quot;: &quot;Overhead - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/overheadLA.png&quot;,
+    &quot;w&quot;: 46,
+    &quot;h&quot;: 93,
+    &quot;title&quot;: &quot;Overhead - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/overheadR.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 66,
+    &quot;title&quot;: &quot;Overhead - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/overheadRA.png&quot;,
+    &quot;w&quot;: 46,
+    &quot;h&quot;: 93,
+    &quot;title&quot;: &quot;Overhead - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/stand_no-mic.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 58,
+    &quot;title&quot;: &quot;Stand No Mic&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/mic_stand/standstraight_no-mic.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Standstraight No Mic&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/IEMwired.png&quot;,
+    &quot;w&quot;: 35,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;IEM Wired&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/Wedge.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 39,
+    &quot;title&quot;: &quot;Wedge&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/WedgeL.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 42,
+    &quot;title&quot;: &quot;Wedge - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/WedgeLA.png&quot;,
+    &quot;w&quot;: 54,
+    &quot;h&quot;: 48,
+    &quot;title&quot;: &quot;Wedge - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/WedgeR.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 42,
+    &quot;title&quot;: &quot;Wedge - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/WedgeRA.png&quot;,
+    &quot;w&quot;: 54,
+    &quot;h&quot;: 48,
+    &quot;title&quot;: &quot;Wedge - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/in_ear.png&quot;,
+    &quot;w&quot;: 42,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;In Ear&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sys.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 42,
+    &quot;title&quot;: &quot;Personal Sys&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sysL.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 61,
+    &quot;title&quot;: &quot;Personal Sys - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sysLA.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 47,
+    &quot;title&quot;: &quot;Personal Sys - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sysR.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 59,
+    &quot;title&quot;: &quot;Personal Sys - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/personal_sysRA.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 47,
+    &quot;title&quot;: &quot;Personal Sys - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/wedgeB.png&quot;,
+    &quot;w&quot;: 33,
+    &quot;h&quot;: 48,
+    &quot;title&quot;: &quot;Wedge - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/wedgeLB.png&quot;,
+    &quot;w&quot;: 54,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Wedge - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/monitor/wedgeRB.png&quot;,
+    &quot;w&quot;: 54,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Wedge - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/Vocal2.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 110,
+    &quot;title&quot;: &quot;Vocal 2&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/Vocal2L.png&quot;,
+    &quot;w&quot;: 70,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Vocal 2 - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/Vocal2LA.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 123,
+    &quot;title&quot;: &quot;Vocal 2 - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/Vocal2R.png&quot;,
+    &quot;w&quot;: 70,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Vocal 2 - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/Vocal2RA.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 123,
+    &quot;title&quot;: &quot;Vocal 2 - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/musicstand.png&quot;,
+    &quot;w&quot;: 58,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Music Stand&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/musicstandBack.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 43,
+    &quot;title&quot;: &quot;Music Stand Back&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/musicstandL.png&quot;,
+    &quot;w&quot;: 44,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Music Stand - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/musicstandLA.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;Music Stand - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/musicstandR.png&quot;,
+    &quot;w&quot;: 44,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Music Stand - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/musicstandRA.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;Music Stand - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/musicstandbackLA.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;Music Stand Back - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/musicstandbackRA.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;Music Stand Back - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standw2lamps.png&quot;,
+    &quot;w&quot;: 46,
+    &quot;h&quot;: 40,
+    &quot;title&quot;: &quot;Stand with 2 Lamps&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standw2lampsB.png&quot;,
+    &quot;w&quot;: 44,
+    &quot;h&quot;: 35,
+    &quot;title&quot;: &quot;Stand with 2 Lamps - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standw2lampsL.png&quot;,
+    &quot;w&quot;: 35,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Stand with 2 Lamps - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standw2lampsLA.png&quot;,
+    &quot;w&quot;: 51,
+    &quot;h&quot;: 58,
+    &quot;title&quot;: &quot;Stand with 2 Lamps - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standw2lampsLB.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;Stand with 2 Lamps - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standw2lampsR.png&quot;,
+    &quot;w&quot;: 35,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Stand with 2 Lamps - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standw2lampsRA.png&quot;,
+    &quot;w&quot;: 51,
+    &quot;h&quot;: 58,
+    &quot;title&quot;: &quot;Stand with 2 Lamps - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standw2lampsRB.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;Stand with 2 Lamps - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standwlamp.png&quot;,
+    &quot;w&quot;: 58,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Stand with Lamp&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standwlampB.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 44,
+    &quot;title&quot;: &quot;Stand with Lamp - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standwlampL.png&quot;,
+    &quot;w&quot;: 44,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Stand with Lamp - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standwlampLA.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;Stand with Lamp - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standwlampLB.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;Stand with Lamp - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standwlampR.png&quot;,
+    &quot;w&quot;: 44,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Stand with Lamp - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standwlampRA.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;Stand with Lamp - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/music_stand/standwlampRB.png&quot;,
+    &quot;w&quot;: 63,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;Stand with Lamp - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/power/electric.png&quot;,
+    &quot;w&quot;: 29,
+    &quot;h&quot;: 42,
+    &quot;title&quot;: &quot;Electric&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/power/electric240UK.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 44,
+    &quot;title&quot;: &quot;Electric 240 UK&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/power/electric240UK4.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 44,
+    &quot;title&quot;: &quot;Electric 240 UK 4&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/power/electric4.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 42,
+    &quot;title&quot;: &quot;Electric 4&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/power/euro.png&quot;,
+    &quot;w&quot;: 35,
+    &quot;h&quot;: 30,
+    &quot;title&quot;: &quot;Euro&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/power/euro4.png&quot;,
+    &quot;w&quot;: 33,
+    &quot;h&quot;: 43,
+    &quot;title&quot;: &quot;Euro 4&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/BoseB2.png&quot;,
+    &quot;w&quot;: 33,
+    &quot;h&quot;: 51,
+    &quot;title&quot;: &quot;Bose B 2&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/BoseL1.png&quot;,
+    &quot;w&quot;: 46,
+    &quot;h&quot;: 91,
+    &quot;title&quot;: &quot;Bose L 1&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/LowProfile.png&quot;,
+    &quot;w&quot;: 62,
+    &quot;h&quot;: 30,
+    &quot;title&quot;: &quot;Low Profile&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/LowProfileB.png&quot;,
+    &quot;w&quot;: 56,
+    &quot;h&quot;: 37,
+    &quot;title&quot;: &quot;Low Profile - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/LowProfileL.png&quot;,
+    &quot;w&quot;: 39,
+    &quot;h&quot;: 60,
+    &quot;title&quot;: &quot;Low Profile - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/LowProfileLA.png&quot;,
+    &quot;w&quot;: 66,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Low Profile - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/LowProfileLB.png&quot;,
+    &quot;w&quot;: 61,
+    &quot;h&quot;: 57,
+    &quot;title&quot;: &quot;Low Profile - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/LowProfileR.png&quot;,
+    &quot;w&quot;: 39,
+    &quot;h&quot;: 60,
+    &quot;title&quot;: &quot;Low Profile - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/LowProfileRA.png&quot;,
+    &quot;w&quot;: 66,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;Low Profile - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/LowProfileRB.png&quot;,
+    &quot;w&quot;: 61,
+    &quot;h&quot;: 56,
+    &quot;title&quot;: &quot;Low Profile - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/Subwoofer.png&quot;,
+    &quot;w&quot;: 90,
+    &quot;h&quot;: 78,
+    &quot;title&quot;: &quot;Subwoofer&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/linearray.png&quot;,
+    &quot;w&quot;: 103,
+    &quot;h&quot;: 90,
+    &quot;title&quot;: &quot;Line Array&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/sidefill.png&quot;,
+    &quot;w&quot;: 66,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Sidefill&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/sidefillB.png&quot;,
+    &quot;w&quot;: 56,
+    &quot;h&quot;: 52,
+    &quot;title&quot;: &quot;Sidefill - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/sidefillL.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 78,
+    &quot;title&quot;: &quot;Sidefill - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/sidefillLA.png&quot;,
+    &quot;w&quot;: 82,
+    &quot;h&quot;: 89,
+    &quot;title&quot;: &quot;Sidefill - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/sidefillLB.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 69,
+    &quot;title&quot;: &quot;Sidefill - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/sidefillR.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 78,
+    &quot;title&quot;: &quot;Sidefill - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/sidefillRA.png&quot;,
+    &quot;w&quot;: 82,
+    &quot;h&quot;: 89,
+    &quot;title&quot;: &quot;Sidefill - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/sidefillRB.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 69,
+    &quot;title&quot;: &quot;Sidefill - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/smallermains.png&quot;,
+    &quot;w&quot;: 54,
+    &quot;h&quot;: 70,
+    &quot;title&quot;: &quot;Smaller Mains&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speaknsubwstand.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 76,
+    &quot;title&quot;: &quot;Speaker and Subwoofer Stand&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speaknsubwstandB.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 90,
+    &quot;title&quot;: &quot;Speaker and Subwoofer Stand - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speaknsubwstandL.png&quot;,
+    &quot;w&quot;: 68,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;Speaker and Subwoofer Stand - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speaknsubwstandLA.png&quot;,
+    &quot;w&quot;: 71,
+    &quot;h&quot;: 84,
+    &quot;title&quot;: &quot;Speaker and Subwoofer Stand - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speaknsubwstandLB.png&quot;,
+    &quot;w&quot;: 70,
+    &quot;h&quot;: 93,
+    &quot;title&quot;: &quot;Speaker and Subwoofer Stand - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speaknsubwstandR.png&quot;,
+    &quot;w&quot;: 68,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;Speaker and Subwoofer Stand - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speaknsubwstandRA.png&quot;,
+    &quot;w&quot;: 71,
+    &quot;h&quot;: 84,
+    &quot;title&quot;: &quot;Speaker and Subwoofer Stand - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speaknsubwstandRB.png&quot;,
+    &quot;w&quot;: 70,
+    &quot;h&quot;: 93,
+    &quot;title&quot;: &quot;Speaker and Subwoofer Stand - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speakwstand.png&quot;,
+    &quot;w&quot;: 52,
+    &quot;h&quot;: 77,
+    &quot;title&quot;: &quot;Speaker with Stand&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speakwstandB.png&quot;,
+    &quot;w&quot;: 52,
+    &quot;h&quot;: 68,
+    &quot;title&quot;: &quot;Speaker with Stand - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speakwstandL.png&quot;,
+    &quot;w&quot;: 64,
+    &quot;h&quot;: 73,
+    &quot;title&quot;: &quot;Speaker with Stand - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speakwstandLA.png&quot;,
+    &quot;w&quot;: 59,
+    &quot;h&quot;: 86,
+    &quot;title&quot;: &quot;Speaker with Stand - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speakwstandLB.png&quot;,
+    &quot;w&quot;: 59,
+    &quot;h&quot;: 92,
+    &quot;title&quot;: &quot;Speaker with Stand - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speakwstandR.png&quot;,
+    &quot;w&quot;: 64,
+    &quot;h&quot;: 73,
+    &quot;title&quot;: &quot;Speaker with Stand - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speakwstandRA.png&quot;,
+    &quot;w&quot;: 59,
+    &quot;h&quot;: 86,
+    &quot;title&quot;: &quot;Speaker with Stand - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/speakwstandRB.png&quot;,
+    &quot;w&quot;: 59,
+    &quot;h&quot;: 92,
+    &quot;title&quot;: &quot;Speaker with Stand - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/stageplotproleft.png&quot;,
+    &quot;w&quot;: 64,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;StagePlotPro Left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/speaker/stageplotprologo.png&quot;,
+    &quot;w&quot;: 64,
+    &quot;h&quot;: 64,
+    &quot;title&quot;: &quot;StagePlotPro Logo&quot;
+  }
+]
+</mxlibrary>

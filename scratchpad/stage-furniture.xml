@@ -1,0 +1,478 @@
+<mxlibrary>
+[
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/BarStoolB.png&quot;,
+    &quot;w&quot;: 48,
+    &quot;h&quot;: 49,
+    &quot;title&quot;: &quot;Bar Stool - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/BarStoolLB.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 44,
+    &quot;title&quot;: &quot;Bar Stool - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/BarStoolRB.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 44,
+    &quot;title&quot;: &quot;Bar Stool - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/OrchSeat.png&quot;,
+    &quot;w&quot;: 75,
+    &quot;h&quot;: 112,
+    &quot;title&quot;: &quot;Orch Seat&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/Stool.png&quot;,
+    &quot;w&quot;: 34,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Stool&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/StoolLA.png&quot;,
+    &quot;w&quot;: 38,
+    &quot;h&quot;: 55,
+    &quot;title&quot;: &quot;Stool - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/StoolRA.png&quot;,
+    &quot;w&quot;: 38,
+    &quot;h&quot;: 55,
+    &quot;title&quot;: &quot;Stool - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstool.png&quot;,
+    &quot;w&quot;: 43,
+    &quot;h&quot;: 60,
+    &quot;title&quot;: &quot;Bar Stool&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstoolL.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Bar Stool - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstoolLA.png&quot;,
+    &quot;w&quot;: 47,
+    &quot;h&quot;: 59,
+    &quot;title&quot;: &quot;Bar Stool - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstoolR.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Bar Stool - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/barstoolRA.png&quot;,
+    &quot;w&quot;: 47,
+    &quot;h&quot;: 59,
+    &quot;title&quot;: &quot;Bar Stool - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chair.png&quot;,
+    &quot;w&quot;: 42,
+    &quot;h&quot;: 60,
+    &quot;title&quot;: &quot;Chair&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairL.png&quot;,
+    &quot;w&quot;: 52,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;Chair - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairLA.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 81,
+    &quot;title&quot;: &quot;Chair - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairR.png&quot;,
+    &quot;w&quot;: 52,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;Chair - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairRA.png&quot;,
+    &quot;w&quot;: 55,
+    &quot;h&quot;: 81,
+    &quot;title&quot;: &quot;Chair - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairback.png&quot;,
+    &quot;w&quot;: 44,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Chairback&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairbackLA.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 65,
+    &quot;title&quot;: &quot;Chairback - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/chairbackRA.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 65,
+    &quot;title&quot;: &quot;Chairback - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobench.png&quot;,
+    &quot;w&quot;: 68,
+    &quot;h&quot;: 39,
+    &quot;title&quot;: &quot;Piano Bench&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchB.png&quot;,
+    &quot;w&quot;: 68,
+    &quot;h&quot;: 39,
+    &quot;title&quot;: &quot;Piano Bench - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchL.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Piano Bench - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchLA.png&quot;,
+    &quot;w&quot;: 69,
+    &quot;h&quot;: 53,
+    &quot;title&quot;: &quot;Piano Bench - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchLB.png&quot;,
+    &quot;w&quot;: 69,
+    &quot;h&quot;: 53,
+    &quot;title&quot;: &quot;Piano Bench - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchR.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Piano Bench - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchRA.png&quot;,
+    &quot;w&quot;: 69,
+    &quot;h&quot;: 53,
+    &quot;title&quot;: &quot;Piano Bench - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/pianobenchRB.png&quot;,
+    &quot;w&quot;: 69,
+    &quot;h&quot;: 53,
+    &quot;title&quot;: &quot;Piano Bench - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofa.png&quot;,
+    &quot;w&quot;: 200,
+    &quot;h&quot;: 95,
+    &quot;title&quot;: &quot;Sofa&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaB.png&quot;,
+    &quot;w&quot;: 200,
+    &quot;h&quot;: 91,
+    &quot;title&quot;: &quot;Sofa - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaL.png&quot;,
+    &quot;w&quot;: 91,
+    &quot;h&quot;: 185,
+    &quot;title&quot;: &quot;Sofa - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaLA.png&quot;,
+    &quot;w&quot;: 200,
+    &quot;h&quot;: 161,
+    &quot;title&quot;: &quot;Sofa - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaLB.png&quot;,
+    &quot;w&quot;: 205,
+    &quot;h&quot;: 166,
+    &quot;title&quot;: &quot;Sofa - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaR.png&quot;,
+    &quot;w&quot;: 91,
+    &quot;h&quot;: 185,
+    &quot;title&quot;: &quot;Sofa - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaRA.png&quot;,
+    &quot;w&quot;: 200,
+    &quot;h&quot;: 161,
+    &quot;title&quot;: &quot;Sofa - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/seat/sofaRB.png&quot;,
+    &quot;w&quot;: 205,
+    &quot;h&quot;: 166,
+    &quot;title&quot;: &quot;Sofa - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/Gobo.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 33,
+    &quot;title&quot;: &quot;Gobo&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboB.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 36,
+    &quot;title&quot;: &quot;Gobo - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboL.png&quot;,
+    &quot;w&quot;: 29,
+    &quot;h&quot;: 110,
+    &quot;title&quot;: &quot;Gobo - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboLA.png&quot;,
+    &quot;w&quot;: 103,
+    &quot;h&quot;: 79,
+    &quot;title&quot;: &quot;Gobo - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboLB.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 78,
+    &quot;title&quot;: &quot;Gobo - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboR.png&quot;,
+    &quot;w&quot;: 29,
+    &quot;h&quot;: 110,
+    &quot;title&quot;: &quot;Gobo - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboRA.png&quot;,
+    &quot;w&quot;: 103,
+    &quot;h&quot;: 79,
+    &quot;title&quot;: &quot;Gobo - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/GoboRB.png&quot;,
+    &quot;w&quot;: 100,
+    &quot;h&quot;: 78,
+    &quot;title&quot;: &quot;Gobo - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/Leslie.png&quot;,
+    &quot;w&quot;: 53,
+    &quot;h&quot;: 54,
+    &quot;title&quot;: &quot;Leslie&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/LeslieL.png&quot;,
+    &quot;w&quot;: 48,
+    &quot;h&quot;: 59,
+    &quot;title&quot;: &quot;Leslie - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/LeslieLA.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Leslie - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/LeslieR.png&quot;,
+    &quot;w&quot;: 48,
+    &quot;h&quot;: 59,
+    &quot;title&quot;: &quot;Leslie - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/LeslieRA.png&quot;,
+    &quot;w&quot;: 65,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Leslie - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/Table.png&quot;,
+    &quot;w&quot;: 59,
+    &quot;h&quot;: 57,
+    &quot;title&quot;: &quot;Table&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/TableLA.png&quot;,
+    &quot;w&quot;: 72,
+    &quot;h&quot;: 70,
+    &quot;title&quot;: &quot;Table - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/TableRA.png&quot;,
+    &quot;w&quot;: 72,
+    &quot;h&quot;: 70,
+    &quot;title&quot;: &quot;Table - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/Tamborim.png&quot;,
+    &quot;w&quot;: 50,
+    &quot;h&quot;: 31,
+    &quot;title&quot;: &quot;Tamborim&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/Tambourine.png&quot;,
+    &quot;w&quot;: 36,
+    &quot;h&quot;: 30,
+    &quot;title&quot;: &quot;Tambourine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium.png&quot;,
+    &quot;w&quot;: 80,
+    &quot;h&quot;: 48,
+    &quot;title&quot;: &quot;Podium&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumB.png&quot;,
+    &quot;w&quot;: 80,
+    &quot;h&quot;: 42,
+    &quot;title&quot;: &quot;Podium - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumL.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 85,
+    &quot;title&quot;: &quot;Podium - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumLA.png&quot;,
+    &quot;w&quot;: 80,
+    &quot;h&quot;: 77,
+    &quot;title&quot;: &quot;Podium - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumLB.png&quot;,
+    &quot;w&quot;: 85,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Podium - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumR.png&quot;,
+    &quot;w&quot;: 41,
+    &quot;h&quot;: 85,
+    &quot;title&quot;: &quot;Podium - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumRA.png&quot;,
+    &quot;w&quot;: 80,
+    &quot;h&quot;: 77,
+    &quot;title&quot;: &quot;Podium - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podiumRB.png&quot;,
+    &quot;w&quot;: 85,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Podium - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_mic.png&quot;,
+    &quot;w&quot;: 80,
+    &quot;h&quot;: 52,
+    &quot;title&quot;: &quot;Podium Mic&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micB.png&quot;,
+    &quot;w&quot;: 80,
+    &quot;h&quot;: 50,
+    &quot;title&quot;: &quot;Podium Mic - Back view&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micL.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 85,
+    &quot;title&quot;: &quot;Podium Mic - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micLA.png&quot;,
+    &quot;w&quot;: 80,
+    &quot;h&quot;: 78,
+    &quot;title&quot;: &quot;Podium Mic - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micLB.png&quot;,
+    &quot;w&quot;: 85,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Podium Mic - Facing left, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micR.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 85,
+    &quot;title&quot;: &quot;Podium Mic - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micRA.png&quot;,
+    &quot;w&quot;: 80,
+    &quot;h&quot;: 78,
+    &quot;title&quot;: &quot;Podium Mic - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/podium_micRB.png&quot;,
+    &quot;w&quot;: 85,
+    &quot;h&quot;: 72,
+    &quot;title&quot;: &quot;Podium Mic - Facing right, rear angle&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectable.png&quot;,
+    &quot;w&quot;: 138,
+    &quot;h&quot;: 59,
+    &quot;title&quot;: &quot;Rectable&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectableL.png&quot;,
+    &quot;w&quot;: 58,
+    &quot;h&quot;: 140,
+    &quot;title&quot;: &quot;Rectable - Facing left&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectableLA.png&quot;,
+    &quot;w&quot;: 148,
+    &quot;h&quot;: 116,
+    &quot;title&quot;: &quot;Rectable - Facing left, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectableR.png&quot;,
+    &quot;w&quot;: 58,
+    &quot;h&quot;: 140,
+    &quot;title&quot;: &quot;Rectable - Facing right&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/rectableRA.png&quot;,
+    &quot;w&quot;: 148,
+    &quot;h&quot;: 116,
+    &quot;title&quot;: &quot;Rectable - Facing right, angled&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/roundtable.png&quot;,
+    &quot;w&quot;: 60,
+    &quot;h&quot;: 62,
+    &quot;title&quot;: &quot;Round Table&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/tamboradomenicana.png&quot;,
+    &quot;w&quot;: 45,
+    &quot;h&quot;: 34,
+    &quot;title&quot;: &quot;Tambora Dominicana&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/tamboralegre.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 43,
+    &quot;title&quot;: &quot;Tambora Alegre&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/table/tarabuka.png&quot;,
+    &quot;w&quot;: 40,
+    &quot;h&quot;: 45,
+    &quot;title&quot;: &quot;Tarabuka&quot;
+  }
+]
+</mxlibrary>

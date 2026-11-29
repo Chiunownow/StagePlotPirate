@@ -1,0 +1,1792 @@
+<mxlibrary>
+[
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/A.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;A&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/AX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;AX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/B.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;B&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/B0.png&quot;,
+    &quot;w&quot;: 12,
+    &quot;h&quot;: 12,
+    &quot;title&quot;: &quot;B 0&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/BX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;BX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/C.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;C&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/CX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;CX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/DX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;DX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/Drum.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;Drum&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/E.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;E&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/EX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;EX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/F.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;F&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/FX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;FX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/G.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;G&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/GX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;GX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/H.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;H&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/HX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;HX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/I.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;I&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/IX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;IX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/J.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;J&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/JX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;JX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/K.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;K&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/KX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;KX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/L.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;L&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/LX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;LX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/M.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;M&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/MX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;MX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/N.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;N&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/NX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;NX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/O.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;O&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/OX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;OX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/P.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;P&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/PX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;PX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/Q.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;Q&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/QX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;QX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/R.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;R&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/RX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;RX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/S.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;S&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/SX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;SX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/T.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;T&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/TX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;TX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/U.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;U&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/UX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;UX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/V.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;V&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/VX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;VX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/W.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;W&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/WX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;WX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/X.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;X&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/XX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;XX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/Y.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;Y&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/YX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;YX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/Z.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;Z&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/ZX.png&quot;,
+    &quot;w&quot;: 28,
+    &quot;h&quot;: 28,
+    &quot;title&quot;: &quot;ZX&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/alphabet/bee.png&quot;,
+    &quot;w&quot;: 12,
+    &quot;h&quot;: 12,
+    &quot;title&quot;: &quot;Bee&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/a_down.png&quot;,
+    &quot;w&quot;: 35,
+    &quot;h&quot;: 26,
+    &quot;title&quot;: &quot;Arrow Down&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/a_up.png&quot;,
+    &quot;w&quot;: 35,
+    &quot;h&quot;: 26,
+    &quot;title&quot;: &quot;Arrow Up&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/acenter.png&quot;,
+    &quot;w&quot;: 15,
+    &quot;h&quot;: 15,
+    &quot;title&quot;: &quot;Acenter&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjlw.png&quot;,
+    &quot;w&quot;: 25,
+    &quot;h&quot;: 25,
+    &quot;title&quot;: &quot;Adjlw&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjrw.png&quot;,
+    &quot;w&quot;: 25,
+    &quot;h&quot;: 25,
+    &quot;title&quot;: &quot;Adjrw&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/adjy.png&quot;,
+    &quot;w&quot;: 25,
+    &quot;h&quot;: 25,
+    &quot;title&quot;: &quot;Adjy&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/aleft.png&quot;,
+    &quot;w&quot;: 15,
+    &quot;h&quot;: 15,
+    &quot;title&quot;: &quot;Aleft&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/aright.png&quot;,
+    &quot;w&quot;: 15,
+    &quot;h&quot;: 15,
+    &quot;title&quot;: &quot;Aright&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/down.png&quot;,
+    &quot;w&quot;: 16,
+    &quot;h&quot;: 11,
+    &quot;title&quot;: &quot;Down&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/icon_bigger.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 32,
+    &quot;title&quot;: &quot;Icon Bigger&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/last.png&quot;,
+    &quot;w&quot;: 26,
+    &quot;h&quot;: 35,
+    &quot;title&quot;: &quot;Last&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/movestage.png&quot;,
+    &quot;w&quot;: 30,
+    &quot;h&quot;: 60,
+    &quot;title&quot;: &quot;Movestage&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/next.png&quot;,
+    &quot;w&quot;: 26,
+    &quot;h&quot;: 35,
+    &quot;title&quot;: &quot;Next&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/arrow/up.png&quot;,
+    &quot;w&quot;: 16,
+    &quot;h&quot;: 10,
+    &quot;title&quot;: &quot;Up&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_bold.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 32,
+    &quot;title&quot;: &quot;Icon Bold&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_color.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 32,
+    &quot;title&quot;: &quot;Icon Color&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_edit.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 32,
+    &quot;title&quot;: &quot;Icon Edit&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_font.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 32,
+    &quot;title&quot;: &quot;Icon Font&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/icon_smaller.png&quot;,
+    &quot;w&quot;: 32,
+    &quot;h&quot;: 32,
+    &quot;title&quot;: &quot;Icon Smaller&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/iconmask.png&quot;,
+    &quot;w&quot;: 128,
+    &quot;h&quot;: 128,
+    &quot;title&quot;: &quot;Iconmask&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/shade.png&quot;,
+    &quot;w&quot;: 75,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Shade&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/icon/shademask.png&quot;,
+    &quot;w&quot;: 75,
+    &quot;h&quot;: 75,
+    &quot;title&quot;: &quot;Shademask&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eight.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eight&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eight8.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Eight 8&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eighteen.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighteen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eighteen18.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Eighteen 18&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eighty.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eightyeight.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty Eight&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eightyfive.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty Five&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eightyfour.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty Four&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eightynine.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty Nine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eightyone.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty One&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eightyseven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty Seven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eightysix.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty Six&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eightythree.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty Three&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eightytwo.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eighty Two&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eleven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Eleven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/eleven11.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Eleven 11&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fifteen.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifteen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fifteen15.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Fifteen 15&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fifty.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fiftyeight.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty Eight&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fiftyfive.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty Five&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fiftyfour.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty Four&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fiftynine.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty Nine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fiftyone.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty One&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fiftyseven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty Seven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fiftysix.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty Six&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fiftythree.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty Three&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fiftytwo.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fifty Two&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/five.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Five&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/five5.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Five 5&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/forty.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fortyeight.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty Eight&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fortyfive.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty Five&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fortyfour.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty Four&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fortynine.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty Nine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fortyone.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty One&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fortyseven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty Seven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fortysix.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty Six&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fortythree.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty Three&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fortytwo.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Forty Two&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/four.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Four&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/four4.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Four 4&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fourteen.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Fourteen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/fourteen14.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Fourteen 14&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/nine.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Nine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/nine9.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Nine 9&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/nineteen.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Nineteen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/nineteen19.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Nineteen 19&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninety.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninetyeight.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety Eight&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninetyfive.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety Five&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninetyfour.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety Four&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninetynine.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety Nine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninetyone.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety One&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninetyseven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety Seven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninetysix.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety Six&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninetythree.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety Three&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ninetytwo.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ninety Two&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/one.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;One&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/one1.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;One 1&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open1.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 1&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open10.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 10&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open11.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 11&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open12.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 12&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open13.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 13&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open14.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 14&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open15.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 15&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open16.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 16&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open17.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 17&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open18.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 18&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open19.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 19&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open2.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 2&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open20.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 20&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open21.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 21&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open22.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 22&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open23.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 23&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open24.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 24&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open25.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 25&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open26.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 26&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open27.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 27&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open28.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 28&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open29.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 29&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open3.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 3&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open30.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 30&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open31.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 31&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open32.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 32&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open33.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 33&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open34.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 34&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open35.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 35&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open36.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 36&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open37.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 37&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open38.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 38&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open39.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 39&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open4.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 4&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open40.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 40&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open41.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 41&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open42.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 42&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open43.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 43&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open44.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 44&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open45.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 45&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open46.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 46&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open47.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 47&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open48.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 48&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open49.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 49&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open5.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 5&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open50.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 50&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open51.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 51&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open52.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 52&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open53.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 53&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open54.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 54&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open55.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 55&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open56.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 56&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open57.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 57&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open58.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 58&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open59.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 59&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open6.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 6&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open60.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 60&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open61.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 61&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open62.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 62&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open63.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 63&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open64.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 64&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open65.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 65&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open66.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 66&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open67.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 67&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open68.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 68&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open69.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 69&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open7.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 7&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open70.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 70&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open71.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 71&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open72.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 72&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open73.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 73&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open74.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 74&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open75.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 75&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open76.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 76&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open77.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 77&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open78.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 78&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open79.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 79&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open8.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 8&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open80.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 80&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open81.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 81&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open82.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 82&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open83.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 83&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open84.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 84&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open85.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 85&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open86.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 86&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open87.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 87&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open88.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 88&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open89.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 89&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open9.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 9&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open90.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 90&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open91.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 91&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open92.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 92&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open93.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 93&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open94.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 94&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open95.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 95&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open96.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 96&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open97.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 97&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open98.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 98&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/open99.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Open 99&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seven7.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Seven 7&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventeen.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventeen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventeen17.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Seventeen 17&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventy.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventyeight.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy Eight&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventyfive.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy Five&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventyfour.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy Four&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventynine.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy Nine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventyone.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy One&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventyseven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy Seven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventysix.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy Six&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventythree.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy Three&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/seventytwo.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Seventy Two&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/six.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Six&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/six6.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Six 6&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixteen.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixteen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixteen16.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Sixteen 16&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixty.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixtyeight.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty Eight&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixtyfive.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty Five&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixtyfour.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty Four&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixtynine.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty Nine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixtyone.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty One&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixtyseven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty Seven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixtysix.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty Six&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixtythree.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty Three&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/sixtytwo.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Sixty Two&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ten.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Ten&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/ten10.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Ten 10&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirteen.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirteen&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirteen13.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Thirteen 13&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirty.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirtyeight.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty Eight&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirtyfive.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty Five&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirtyfour.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty Four&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirtynine.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty Nine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirtyone.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty One&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirtyseven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty Seven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirtysix.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty Six&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirtythree.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty Three&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/thirtytwo.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Thirty Two&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/three.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Three&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/three3.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Three 3&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twelve.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twelve&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twelve12.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Twelve 12&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twenty.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twenty20.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Twenty 20&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentyeight.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty Eight&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentyfive.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty Five&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentyfour.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty Four&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentyfour24.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Twenty Four 24&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentynine.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty Nine&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentyone.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty One&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentyone21.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Twenty One 21&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentyseven.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty Seven&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentysix.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty Six&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentythree.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty Three&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentythree23.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Twenty Three 23&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentytwo.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Twenty Two&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/twentytwo22.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Twenty Two 22&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/two.png&quot;,
+    &quot;w&quot;: 27,
+    &quot;h&quot;: 27,
+    &quot;title&quot;: &quot;Two&quot;
+  },
+  {
+    &quot;data&quot;: &quot;https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/numerical/two2.png&quot;,
+    &quot;w&quot;: 22,
+    &quot;h&quot;: 22,
+    &quot;title&quot;: &quot;Two 2&quot;
+  }
+]
+</mxlibrary>

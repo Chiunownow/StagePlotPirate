@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f4">
+    <meta name="description" content="轻量级舞台图编辑器，支持多语言、AI Agent JSON 与 PDF/PNG 导出。">
+    <title>StagePlotPirate — 舞台图编辑器</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="StagePlotPirate">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span class="brand-copy"><strong>StagePlotPirate</strong><small data-i18n="brand.subtitle">STAGE PLOT</small></span>
+        </a>
+        <div class="project-field">
+          <label class="sr-only" for="stage-name" data-i18n="project.name">舞台图名称</label>
+          <input id="stage-name" value="Summer Tour · Main Stage" maxlength="60" data-i18n-aria-label="project.name" aria-label="舞台图名称">
+          <span class="save-state" id="save-state"><i></i><span data-i18n="save.saved">已自动保存</span></span>
+        </div>
+        <div class="top-actions">
+          <select id="language-select" class="language-select" data-i18n-aria-label="language.label" aria-label="界面语言">
+            <option value="zh-CN" data-i18n="language.zh">简体中文</option>
+            <option value="en" data-i18n="language.en">English</option>
+          </select>
+          <button class="button button-quiet" id="import-button"><span aria-hidden="true">↥</span><span class="button-label" data-i18n="action.import">导入</span></button>
+          <button class="button button-dark" id="export-button"><span aria-hidden="true">↓</span><span class="button-label" data-i18n="action.export">导出</span></button>
+          <input id="file-input" class="sr-only" type="file" accept=".json,application/json">
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="library panel" data-i18n-aria-label="library.label" aria-label="图形素材库">
+          <div class="panel-heading">
+            <div><span class="eyebrow" data-i18n="library.eyebrow">舞台素材库</span><h1 data-i18n="library.title">图形素材</h1></div>
+            <span class="count-pill" id="asset-count">361</span>
+          </div>
+          <div class="sidebar-tabs" role="tablist" data-i18n-aria-label="sidebar.tabsLabel" aria-label="素材与图层">
+            <button class="sidebar-tab active" type="button" role="tab" aria-selected="true" data-sidebar-panel="library-content" data-i18n="sidebar.assets">素材</button>
+            <button class="sidebar-tab" type="button" role="tab" aria-selected="false" data-sidebar-panel="layers-content" data-i18n="sidebar.layers">图层</button>
+          </div>
+          <div class="sidebar-content" id="library-content" role="tabpanel">
+            <label class="search-box">
+              <span aria-hidden="true">⌕</span>
+              <input id="search-input" type="search" data-i18n-placeholder="library.search" placeholder="搜索乐器、设备…" autocomplete="off">
+              <kbd>/</kbd>
+            </label>
+            <div class="category-list" id="category-list" role="group" data-i18n-aria-label="library.categories" aria-label="图形分类"></div>
+          </div>
+          <div class="sidebar-content layers-content" id="layers-content" role="tabpanel" hidden>
+            <div class="layers-heading">
+              <span class="eyebrow" data-i18n="layers.eyebrow">当前舞台对象</span>
+              <span class="count-pill" id="layer-count">0</span>
+            </div>
+            <div class="layer-list" id="layer-list"></div>
+            <p class="layers-empty" id="layers-empty" data-i18n="layers.empty">添加设备后，可在此快速选择与管理。</p>
+            <div class="saved-groups">
+              <div class="layers-heading">
+                <span class="eyebrow" data-i18n="groups.saved">已保存的组合</span>
+                <span class="count-pill" id="saved-group-count">0</span>
+              </div>
+              <div class="saved-group-list" id="saved-group-list"></div>
+              <p class="layers-empty" id="saved-groups-empty" data-i18n="groups.empty">框选多个对象后，保存常用组合以便重复使用。</p>
+            </div>
+          </div>
+          <div class="library-footer"><span class="vector-dot"></span><span data-i18n="library.vector">原版舞台俯视素材</span></div>
+        </aside>
+
+        <section class="editor" data-i18n-aria-label="editor.label" aria-label="舞台图编辑器">
+          <div class="editor-toolbar">
+            <div class="tool-group" role="toolbar" data-i18n-aria-label="editor.editing" aria-label="编辑操作">
+              <button class="icon-button" id="undo-button" type="button" data-i18n-title="action.undo" data-i18n-aria-label="action.undo" title="撤销" aria-label="撤销" disabled>↶</button>
+              <button class="icon-button" id="redo-button" type="button" data-i18n-title="action.redo" data-i18n-aria-label="action.redo" title="重做" aria-label="重做" disabled>↷</button>
+              <button class="icon-button" id="duplicate-button" type="button" data-i18n-title="action.duplicateSelection" data-i18n-aria-label="action.duplicateSelection" title="复制所选" aria-label="复制所选" disabled>⧉</button>
+              <button class="icon-button danger-hover" id="clear-button" type="button" data-i18n-title="editor.clear" data-i18n-aria-label="editor.clear" title="清空舞台" aria-label="清空舞台">⌫</button>
+              <button class="tool-button" id="add-text-button" type="button" data-i18n-title="text.add" title="添加文本"><strong aria-hidden="true">T</strong><span class="tool-label" data-i18n="text.add">文本</span></button>
+            </div>
+            <div class="toolbar-spacer"></div>
+            <div class="tool-group canvas-actions">
+              <button class="tool-button grid-toggle" id="grid-button" type="button" aria-pressed="true" title="隐藏网格"><span aria-hidden="true">▦</span><span class="tool-label" data-i18n="editor.grid">网格</span></button>
+              <button class="tool-button" id="sample-button" type="button" data-i18n-title="editor.sample" title="加载示例"><span aria-hidden="true">✦</span><span class="tool-label" data-i18n="editor.sample">示例</span></button>
+              <span class="toolbar-divider zoom-divider"></span>
+              <div class="zoom-controls" role="group" data-i18n-aria-label="editor.zoomControls" aria-label="缩放控制">
+                <button class="icon-button small-button" id="zoom-out" type="button" data-i18n-title="editor.zoomOut" data-i18n-aria-label="editor.zoomOut" aria-label="缩小">−</button>
+                <span id="zoom-level">100%</span>
+                <button class="icon-button small-button" id="zoom-in" type="button" data-i18n-title="editor.zoomIn" data-i18n-aria-label="editor.zoomIn" aria-label="放大">+</button>
+              </div>
+              <button class="icon-button small-button" id="zoom-fit" type="button" data-i18n-title="editor.zoomFit" data-i18n-aria-label="editor.zoomFit" aria-label="适合画布">⛶</button>
+            </div>
+          </div>
+          <div class="canvas-scroll" id="canvas-scroll">
+            <div class="selection-toolbar" id="selection-toolbar" role="toolbar" data-i18n-aria-label="editor.selectionActions" aria-label="所选对象操作" hidden>
+              <span class="selection-count" id="selection-count"></span>
+              <span class="toolbar-divider"></span>
+              <button class="context-button" id="context-duplicate" type="button"><span aria-hidden="true">⧉</span><span data-i18n="action.duplicate">复制</span></button>
+              <button class="context-button" id="context-group" type="button" data-i18n-title="groups.groupHint" title="组合所选对象"><span aria-hidden="true">▣</span><span data-i18n="groups.group">组合</span></button>
+              <button class="context-button" id="context-ungroup" type="button" data-i18n-title="groups.ungroupHint" title="取消组合"><span aria-hidden="true">▢</span><span data-i18n="groups.ungroup">取消组合</span></button>
+              <button class="context-button" id="context-save-group" type="button" data-i18n-title="groups.saveHint" title="保存为可重复使用的组合"><span aria-hidden="true">♡</span><span data-i18n="groups.save">保存组合</span></button>
+              <span class="toolbar-divider"></span>
+              <button class="context-button layer-order-button" id="layer-backward" type="button" data-i18n-title="layers.sendBackward" title="下移一层"><span aria-hidden="true">↓</span><span data-i18n="layers.down">下移</span></button>
+              <button class="context-button layer-order-button" id="layer-forward" type="button" data-i18n-title="layers.bringForward" title="上移一层"><span aria-hidden="true">↑</span><span data-i18n="layers.up">上移</span></button>
+              <button class="context-button layer-order-button" id="layer-send-back" type="button" data-i18n-title="layers.sendToBack" title="置于底层"><span aria-hidden="true">⇊</span></button>
+              <button class="context-button layer-order-button" id="layer-bring-front" type="button" data-i18n-title="layers.bringToFront" title="置于顶层"><span aria-hidden="true">⇈</span></button>
+              <button class="context-button context-danger" id="context-delete" type="button"><span aria-hidden="true">⌫</span><span data-i18n="inspector.delete">删除</span></button>
+            </div>
+            <div class="canvas-frame">
+              <svg id="stage-canvas" viewBox="0 0 1000 650" role="application" data-i18n-aria-label="editor.canvas" aria-label="舞台图画布，可拖动设备调整位置" xmlns="http://www.w3.org/2000/svg"></svg>
+            </div>
+          </div>
+          <div class="canvas-footer">
+            <span class="canvas-hint" data-i18n="editor.boxHintText">点击图形选中，拖动图形移动，空白处拖动框选</span>
+            <span class="canvas-shortcuts" data-i18n="editor.panHint">空格拖动平移 · Ctrl+滚轮缩放</span>
+            <span id="item-count">0 个设备</span>
+          </div>
+          <nav class="mobile-tabs" data-i18n-aria-label="editor.label" aria-label="编辑器面板">
+            <button class="mobile-tab" data-mobile-panel="library">＋ <span data-i18n="library.title">图形</span></button>
+            <button class="mobile-tab active" data-mobile-panel="stage">▤ <span data-i18n="editor.title">舞台</span></button>
+            <button class="mobile-tab" data-mobile-panel="inspector">✳ <span data-i18n="inspector.label">属性 / AI</span></button>
+          </nav>
+        </section>
+
+        <aside class="inspector panel" data-i18n-aria-label="inspector.label" aria-label="设备属性与 AI 助手">
+          <div class="inspector-tabs" role="tablist">
+            <button class="inspector-tab active" role="tab" aria-selected="true" data-panel="properties" data-i18n="inspector.propertiesTab">属性</button>
+            <button class="inspector-tab" role="tab" aria-selected="false" data-panel="agent">✳ <span data-i18n="inspector.agentTab">AI 助手</span></button>
+          </div>
+          <section class="property-panel" id="property-panel">
+            <div class="panel-heading inspector-heading">
+              <div><span class="eyebrow" data-i18n="inspector.eyebrow">已选设备</span><h2 data-i18n="inspector.title">设备属性</h2></div>
+            </div>
+            <div class="empty-selection" id="empty-selection">
+              <div class="empty-icon" aria-hidden="true">⌖</div>
+              <strong data-i18n="inspector.none">选择一个设备</strong>
+              <p data-i18n="inspector.noneHint">点击设备查看和编辑属性。拖动空白区域可框选多个设备。</p>
+              <button class="delete-button selection-delete" id="delete-selection" data-i18n="inspector.deleteMany" hidden>删除已选中的设备</button>
+            </div>
+            <div class="property-fields" id="property-fields" hidden>
+              <div class="selected-preview" id="selected-preview"></div>
+              <div class="field-row">
+                <label class="field-group"><span class="field-label" data-i18n="inspector.rotation">旋转角度</span><span class="suffix-input"><input id="item-rotation" type="number" min="0" max="359" step="15"><span>°</span></span></label>
+              </div>
+              <div class="field-row item-size-row">
+                <label class="field-group"><span class="field-label" data-i18n="inspector.width">宽度</span><span class="suffix-input"><input id="item-width" type="number" min="24" max="400" step="1"><span>px</span></span></label>
+                <label class="field-group"><span class="field-label" data-i18n="inspector.height">高度</span><span class="suffix-input"><input id="item-height" type="number" min="24" max="400" step="1"><span>px</span></span></label>
+              </div>
+              <div id="text-fields" class="text-fields" hidden>
+                <label class="field-label" for="text-content" data-i18n="text.content">文本内容</label>
+                <textarea class="text-content-input" id="text-content" maxlength="1000"></textarea>
+                <label class="field-group text-size-field"><span class="field-label" data-i18n="text.size">字号</span><span class="suffix-input"><input id="text-size" type="number" min="10" max="72" step="1"><span>px</span></span></label>
+                <div class="text-format-options">
+                  <label class="format-toggle"><input id="text-bold" type="checkbox"><strong>B</strong><span data-i18n="text.bold">粗体</span></label>
+                  <label class="format-toggle"><input id="text-italic" type="checkbox"><em>I</em><span data-i18n="text.italic">斜体</span></label>
+                  <label class="format-toggle"><input id="text-strikethrough" type="checkbox"><s>S</s><span data-i18n="text.strikethrough">删除线</span></label>
+                  <label class="format-toggle"><input id="text-underline" type="checkbox"><u>U</u><span data-i18n="text.underline">下划线</span></label>
+                </div>
+                <div class="field-row text-color-row">
+                  <label class="field-group"><span class="field-label" data-i18n="text.textColor">文字颜色</span><span class="color-input"><input id="text-color" type="color"><span data-i18n="text.choose">选择</span></span></label>
+                  <label class="field-group"><span class="field-label" data-i18n="text.backgroundColor">背景颜色</span><span class="color-input"><input id="text-background" type="color"><span data-i18n="text.choose">选择</span></span></label>
+                </div>
+                <label class="field-group text-border-field"><span class="field-label" data-i18n="text.borderColor">边框颜色</span><span class="color-input"><input id="text-border" type="color"><span data-i18n="text.choose">选择</span></span></label>
+              </div>
+              <button class="delete-button" id="delete-button" data-i18n="inspector.delete">移除这个设备</button>
+            </div>
+            <div class="stage-settings">
+              <span class="eyebrow" data-i18n="stage.eyebrow">舞台尺寸</span>
+              <h3 data-i18n="stage.title">舞台尺寸</h3>
+              <div class="field-row">
+                <label class="field-group"><span class="field-label" data-i18n="stage.width">宽度</span><span class="suffix-input"><input id="stage-width" type="number" min="3" max="100" value="12"><span data-i18n="stage.meters">米</span></span></label>
+                <label class="field-group"><span class="field-label" data-i18n="stage.depth">深度</span><span class="suffix-input"><input id="stage-depth" type="number" min="3" max="100" value="8"><span data-i18n="stage.meters">米</span></span></label>
+              </div>
+            </div>
+          </section>
+          <section class="agent-panel" id="agent-panel" hidden>
+            <div class="panel-heading inspector-heading">
+              <div><span class="eyebrow" data-i18n="agent.eyebrow">AI 已就绪</span><h2 data-i18n="agent.title">AI 舞台助手</h2></div>
+              <span class="agent-badge">JSON</span>
+            </div>
+            <p class="agent-intro" data-i18n="agent.intro">把舞台图交给你常用的 AI，再将它生成的结构化方案粘贴回来，一键应用到画布。</p>
+            <button class="prompt-button" id="copy-prompt"><span>↗</span><span data-i18n="agent.copyPrompt">复制 Agent 提示词</span></button>
+            <label class="field-label agent-input-label" for="agent-input" data-i18n="agent.input">粘贴 AI 生成的 JSON</label>
+            <textarea id="agent-input" data-i18n-placeholder="agent.placeholder" spellcheck="false" placeholder='{"actions":[{"op":"add","assetId":"drum-edrums","x":500,"y":170}]}'></textarea>
+            <button class="button button-dark apply-agent" id="apply-agent"><span data-i18n="agent.apply">应用到舞台</span><span aria-hidden="true">→</span></button>
+            <p class="agent-hint" data-i18n="agent.hint">支持完整舞台方案或增量操作。数据保存在本机，不需要 API 密钥。</p>
+            <a class="schema-link" href="./agent-schema.json" target="_blank" rel="noreferrer" data-i18n="agent.schema">查看 Agent JSON 规范 ↗</a>
+          </section>
+          <div class="inspector-bottom"><span class="privacy-lock">⌑</span><span data-i18n="privacy.local">你的设计只保存在此设备</span></div>
+        </aside>
+      </main>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+      <dialog class="export-dialog" id="export-dialog" aria-labelledby="export-title">
+        <form method="dialog" class="dialog-close-form"><button class="dialog-close" data-i18n-aria-label="action.close" aria-label="关闭">×</button></form>
+        <span class="eyebrow" data-i18n="export.eyebrow">分享你的舞台图</span>
+        <h2 id="export-title" data-i18n="export.title">导出舞台图</h2>
+        <p data-i18n="export.intro">选择适合你的格式，矢量图可无限放大不失真。</p>
+        <div class="export-options">
+          <button class="export-option" data-export="svg"><span class="export-icon svg-icon">◇</span><span><strong data-i18n="export.svg">SVG 矢量图</strong><small data-i18n="export.svgHint">轻巧清晰，适合继续编辑</small></span><span class="option-arrow">→</span></button>
+          <button class="export-option" data-export="png"><span class="export-icon png-icon">▧</span><span><strong data-i18n="export.png">PNG 图片</strong><small data-i18n="export.pngHint">高清图片，方便分享预览</small></span><span class="option-arrow">→</span></button>
+          <button class="export-option" data-export="pdf"><span class="export-icon pdf-icon">▤</span><span><strong data-i18n="export.pdf">PDF 文档</strong><small data-i18n="export.pdfHint">打印或发送给演出团队</small></span><span class="option-arrow">→</span></button>
+          <button class="export-option" data-export="json"><span class="export-icon json-icon">{ }</span><span><strong data-i18n="export.json">JSON 项目文件</strong><small data-i18n="export.jsonHint">备份作品或交给 AI Agent</small></span><span class="option-arrow">→</span></button>
+        </div>
+      </dialog>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

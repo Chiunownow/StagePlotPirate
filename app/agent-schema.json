@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StagePlotPirate Agent Actions",
+  "description": "StagePlotPirate AI assistant input. Positions use viewBox coordinates: x 0-1000, y 0-650. Stage dimensions control the usable area.",
+  "oneOf": [
+    { "$ref": "#/$defs/plot" },
+    { "$ref": "#/$defs/actionBatch" }
+  ],
+  "$defs": {
+    "plot": {
+      "type": "object",
+      "required": ["stage", "items"],
+      "properties": {
+        "version": { "enum": [1, 2] },
+        "stage": {
+          "type": "object",
+          "required": ["name", "widthMeters", "depthMeters"],
+          "properties": {
+            "name": { "type": "string", "maxLength": 60 },
+            "widthMeters": { "type": "number", "minimum": 3, "maximum": 100 },
+            "depthMeters": { "type": "number", "minimum": 3, "maximum": 100 }
+          },
+          "additionalProperties": false
+        },
+        "items": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/item" }
+        },
+        "groups": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/group" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "item": {
+      "type": "object",
+      "required": ["id", "type", "label", "x", "y"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "type": {
+          "enum": ["drums", "guitar", "bass", "keyboard", "vocals", "mic", "monitor", "amp", "speaker", "mixer", "di", "piano", "sax", "percussion", "stand", "table", "riser", "performer", "audio", "dj", "stage", "connector", "pedal", "power", "seat", "strings", "wind", "instrument", "text"]
+        },
+        "assetId": { "type": ["string", "null"], "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 48 },
+        "x": { "type": "number", "minimum": 0, "maximum": 1000 },
+        "y": { "type": "number", "minimum": 0, "maximum": 650 },
+        "width": { "type": "number", "minimum": 24, "maximum": 400, "default": 76 },
+        "height": { "type": "number", "minimum": 24, "maximum": 400, "default": 66 },
+        "rotation": { "type": "integer", "minimum": 0, "maximum": 359, "default": 0 },
+        "content": { "type": "string", "maxLength": 1000 },
+        "fontSize": { "type": "number", "minimum": 10, "maximum": 72 },
+        "textColor": { "$ref": "#/$defs/color" },
+        "backgroundColor": { "$ref": "#/$defs/color" },
+        "borderColor": { "$ref": "#/$defs/color" },
+        "bold": { "type": "boolean" },
+        "italic": { "type": "boolean" },
+        "strikethrough": { "type": "boolean" },
+        "underline": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "group": {
+      "type": "object",
+      "required": ["id", "name", "itemIds"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 48 },
+        "itemIds": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "actionBatch": {
+      "type": "object",
+      "required": ["actions"],
+      "properties": {
+        "actions": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": ["op", "type", "x", "y"],
+                "properties": {
+                  "op": { "const": "add" },
+                  "type": { "$ref": "#/$defs/item/properties/type" },
+                  "assetId": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+                  "label": { "type": "string", "maxLength": 48 },
+                  "x": { "type": "number", "minimum": 0, "maximum": 1000 },
+                  "y": { "type": "number", "minimum": 0, "maximum": 650 },
+                  "width": { "type": "number", "minimum": 24, "maximum": 400 },
+                  "height": { "type": "number", "minimum": 24, "maximum": 400 },
+                  "rotation": { "type": "integer", "minimum": 0, "maximum": 359 },
+                  "content": { "type": "string", "maxLength": 1000 },
+                  "fontSize": { "type": "number", "minimum": 10, "maximum": 72 },
+                  "textColor": { "$ref": "#/$defs/color" },
+                  "backgroundColor": { "$ref": "#/$defs/color" },
+                  "borderColor": { "$ref": "#/$defs/color" },
+                  "bold": { "type": "boolean" },
+                  "italic": { "type": "boolean" },
+                  "strikethrough": { "type": "boolean" },
+                  "underline": { "type": "boolean" }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": ["op", "id", "x", "y"],
+                "properties": {
+                  "op": { "const": "move" },
+                  "id": { "type": "string" },
+                  "x": { "type": "number", "minimum": 0, "maximum": 1000 },
+                  "y": { "type": "number", "minimum": 0, "maximum": 650 }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": ["op", "id"],
+                "properties": {
+                  "op": { "const": "update" },
+                  "id": { "type": "string" },
+                  "label": { "type": "string", "maxLength": 48 },
+                  "rotation": { "type": "integer", "minimum": 0, "maximum": 359 },
+                  "assetId": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+                  "width": { "type": "number", "minimum": 24, "maximum": 400 },
+                  "height": { "type": "number", "minimum": 24, "maximum": 400 },
+                  "content": { "type": "string", "maxLength": 1000 },
+                  "fontSize": { "type": "number", "minimum": 10, "maximum": 72 },
+                  "textColor": { "$ref": "#/$defs/color" },
+                  "backgroundColor": { "$ref": "#/$defs/color" },
+                  "borderColor": { "$ref": "#/$defs/color" },
+                  "bold": { "type": "boolean" },
+                  "italic": { "type": "boolean" },
+                  "strikethrough": { "type": "boolean" },
+                  "underline": { "type": "boolean" }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": ["op", "id"],
+                "properties": {
+                  "op": { "const": "delete" },
+                  "id": { "type": "string" }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": ["op", "name"],
+                "properties": {
+                  "op": { "const": "renameStage" },
+                  "name": { "type": "string", "maxLength": 60 }
+                },
+                "additionalProperties": false
+              }
+            ]
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,39 +1,39 @@
 <templates>
     <clibs name="stageplot">
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Acoustic%20Guitar%20Players.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Arrows%20and%20Markers.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Audio%20Devices.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Audio%20and%20Video%20Connectors.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Bass%20Equipment.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Choir%20and%20Risers.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/DJ%20Equipment.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Drum%20Kit.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Effects%20Pedals.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Electric%20Guitar%20Equipment.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Formatting%20Icons.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Guitar%20Stands.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Acoustic Guitar Players.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Arrows and Markers.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Audio Devices.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Audio and Video Connectors.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Bass Equipment.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Choir and Risers.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/DJ Equipment.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Drum Kit.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Effects Pedals.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Electric Guitar Equipment.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Formatting Icons.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Guitar Stands.xml</add>
         <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Keyboards.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Letters%20and%20Characters.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Microphone%20Stands.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Letters and Characters.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Microphone Stands.xml</add>
         <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Microphones.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Music%20Stands.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Music Stands.xml</add>
         <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Numbers.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Percussion%20Instruments.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Performer%20Figures.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Pianos%20and%20Organs.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Plucked%20Strings.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Power%20Symbols.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Percussion Instruments.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Performer Figures.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Pianos and Organs.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Plucked Strings.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Power Symbols.xml</add>
         <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Saxophones.xml</add>
         <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Seating.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Singer%20Figures.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Singer Figures.xml</add>
         <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Speakers.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Stage%20Gear%20and%20Rigging.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Stage%20Monitors.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Stage%20Setups.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/String%20Instruments.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Stage Gear and Rigging.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Stage Monitors.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Stage Setups.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/String Instruments.xml</add>
         <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Synthesizers.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Tables%20and%20Stage%20Items.xml</add>
-        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Wind%20Instruments.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Tables and Stage Items.xml</add>
+        <add>Uhttps://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/scratchpad/Wind Instruments.xml</add>
     </clibs>
     <template url="https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/example.xml" title="Stage Plot Example" section="basic" clibs="stageplot" preview="https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/example.png"/>
 </templates>

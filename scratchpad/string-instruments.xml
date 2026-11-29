@@ -3,132 +3,132 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/Violin.png",
     "w": 68,
     "h": 49,
-    "title": "Violin"
+    "title": "Violin | 弦乐器"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/cellist.png",
     "w": 76,
     "h": 86,
-    "title": "Cellist"
+    "title": "Cellist | 弦乐器"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/cellistL.png",
     "w": 75,
     "h": 74,
-    "title": "Cellist - Facing left"
+    "title": "Cellist - Facing left | 弦乐器 朝左"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/cellistLA.png",
     "w": 90,
     "h": 89,
-    "title": "Cellist - Facing left, angled"
+    "title": "Cellist - Facing left, angled | 弦乐器 朝左 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/cellistR.png",
     "w": 67,
     "h": 71,
-    "title": "Cellist - Facing right"
+    "title": "Cellist - Facing right | 弦乐器 朝右"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/cellistRA.png",
     "w": 70,
     "h": 90,
-    "title": "Cellist - Facing right, angled"
+    "title": "Cellist - Facing right, angled | 弦乐器 朝右 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/cello.png",
     "w": 44,
     "h": 81,
-    "title": "Cello"
+    "title": "Cello | 弦乐器"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/flute.png",
     "w": 99,
     "h": 10,
-    "title": "Flute"
+    "title": "Flute | 弦乐器"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/fluteL.png",
     "w": 10,
     "h": 104,
-    "title": "Flute - Facing left"
+    "title": "Flute - Facing left | 弦乐器 朝左"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/fluteLA.png",
     "w": 94,
     "h": 56,
-    "title": "Flute - Facing left, angled"
+    "title": "Flute - Facing left, angled | 弦乐器 朝左 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/fluteR.png",
     "w": 10,
     "h": 104,
-    "title": "Flute - Facing right"
+    "title": "Flute - Facing right | 弦乐器 朝右"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/fluteRA.png",
     "w": 94,
     "h": 56,
-    "title": "Flute - Facing right, angled"
+    "title": "Flute - Facing right, angled | 弦乐器 朝右 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/stringbass.png",
     "w": 56,
     "h": 99,
-    "title": "String Bass"
+    "title": "String Bass | 弦乐器"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/viola.png",
     "w": 52,
     "h": 54,
-    "title": "Viola"
+    "title": "Viola | 弦乐器"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/violinist.png",
     "w": 95,
     "h": 68,
-    "title": "Violinist"
+    "title": "Violinist | 弦乐器"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/violinistB.png",
     "w": 95,
     "h": 70,
-    "title": "Violinist - Back view"
+    "title": "Violinist - Back view | 弦乐器 背面"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/violinistL.png",
     "w": 60,
     "h": 105,
-    "title": "Violinist - Facing left"
+    "title": "Violinist - Facing left | 弦乐器 朝左"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/violinistLA.png",
     "w": 90,
     "h": 78,
-    "title": "Violinist - Facing left, angled"
+    "title": "Violinist - Facing left, angled | 弦乐器 朝左 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/violinistLB.png",
     "w": 60,
     "h": 105,
-    "title": "Violinist - Facing left, rear angle"
+    "title": "Violinist - Facing left, rear angle | 弦乐器 朝左 后斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/violinistR.png",
     "w": 66,
     "h": 81,
-    "title": "Violinist - Facing right"
+    "title": "Violinist - Facing right | 弦乐器 朝右"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/violinistRA.png",
     "w": 67,
     "h": 75,
-    "title": "Violinist - Facing right, angled"
+    "title": "Violinist - Facing right, angled | 弦乐器 朝右 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/string/violinistRB.png",
     "w": 90,
     "h": 64,
-    "title": "Violinist - Facing right, rear angle"
+    "title": "Violinist - Facing right, rear angle | 弦乐器 朝右 后斜角"
   }
 ]</mxlibrary>

@@ -3,78 +3,78 @@
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/BossPedal.png",
     "w": 17,
     "h": 30,
-    "title": "Boss Pedal"
+    "title": "Boss Pedal | 效果器踏板"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/BossPedalL.png",
     "w": 30,
     "h": 17,
-    "title": "Boss Pedal - Facing left"
+    "title": "Boss Pedal - Facing left | 效果器踏板 朝左"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/BossPedalLA.png",
     "w": 28,
     "h": 32,
-    "title": "Boss Pedal - Facing left, angled"
+    "title": "Boss Pedal - Facing left, angled | 效果器踏板 朝左 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/BossPedalR.png",
     "w": 30,
     "h": 17,
-    "title": "Boss Pedal - Facing right"
+    "title": "Boss Pedal - Facing right | 效果器踏板 朝右"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/BossPedalRA.png",
     "w": 28,
     "h": 32,
-    "title": "Boss Pedal - Facing right, angled"
+    "title": "Boss Pedal - Facing right, angled | 效果器踏板 朝右 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/pedalboard.png",
     "w": 50,
     "h": 34,
-    "title": "Pedalboard"
+    "title": "Pedalboard | 效果器踏板"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/pedalboardB.png",
     "w": 50,
     "h": 37,
-    "title": "Pedalboard - Back view"
+    "title": "Pedalboard - Back view | 效果器踏板 背面"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/pedalboardL.png",
     "w": 40,
     "h": 50,
-    "title": "Pedalboard - Facing left"
+    "title": "Pedalboard - Facing left | 效果器踏板 朝左"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/pedalboardLA.png",
     "w": 57,
     "h": 51,
-    "title": "Pedalboard - Facing left, angled"
+    "title": "Pedalboard - Facing left, angled | 效果器踏板 朝左 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/pedalboardLB.png",
     "w": 60,
     "h": 53,
-    "title": "Pedalboard - Facing left, rear angle"
+    "title": "Pedalboard - Facing left, rear angle | 效果器踏板 朝左 后斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/pedalboardR.png",
     "w": 42,
     "h": 50,
-    "title": "Pedalboard - Facing right"
+    "title": "Pedalboard - Facing right | 效果器踏板 朝右"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/pedalboardRA.png",
     "w": 60,
     "h": 51,
-    "title": "Pedalboard - Facing right, angled"
+    "title": "Pedalboard - Facing right, angled | 效果器踏板 朝右 斜角"
   },
   {
     "data": "https://cdn.jsdelivr.net/gh/Chiunownow/StagePlotPirate/src/img/pedal/pedalboardRB.png",
     "w": 60,
     "h": 53,
-    "title": "Pedalboard - Facing right, rear angle"
+    "title": "Pedalboard - Facing right, rear angle | 效果器踏板 朝右 后斜角"
   }
 ]</mxlibrary>
